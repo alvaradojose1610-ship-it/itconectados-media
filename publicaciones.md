@@ -34,6 +34,7 @@
 | 25-nov | Ópticas (ejemplo): "¿Quién te debe y cuánto?" ficha de paciente con saldo pendiente, CTA ÓPTICA por DM | historias/2026-11-25.jpg | 18056574380816850 |
 | 26-nov | Dato útil: si respondes lo mismo 3 veces al día, puede ser automático (pedido, horario, factura), CTA por DM | historias/2026-11-26.jpg | 17957536572276273 |
 | 27-nov | Encuesta en texto: ¿dónde llevas el control de tu negocio? (cuaderno, Excel, WhatsApp, sistema; respuesta por DM) | historias/2026-11-27.jpg | 18139982161657681 |
+| 30-nov | Ópticas (ejemplo): "¿Quién no te compra hace 6 meses?" campañas WhatsApp con filtro +6 meses, CTA ÓPTICA por DM | historias/2026-11-30.jpg | 18121719698101232 |
 
 ## Programado
 | Fecha | Tipo | Tema / pieza | Archivo(s) | CTA |
