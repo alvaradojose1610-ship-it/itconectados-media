@@ -37,6 +37,7 @@
 | 30-nov | Ópticas (ejemplo): "¿Quién no te compra hace 6 meses?" campañas WhatsApp con filtro +6 meses, CTA ÓPTICA por DM | historias/2026-11-30.jpg | 18121719698101232 |
 | 01-dic | Dato útil: 3 señales de que tu negocio ya necesita un sistema (ventas, datos dispersos, pendientes en tu memoria), CTA por DM | historias/2026-12-01.jpg | 18106551755379161 |
 | 02-dic | Encuesta en texto: ¿cuánto tardas en saber cuánto vendiste ayer? (al instante, minutos sumando, preguntarle a alguien, no sé; respuesta por DM) | historias/2026-12-02.jpg | 18019435004985626 |
+| 03-dic | Ópticas (ejemplo): "¿Cuántos pacientes te dejaron plantado?" agenda de citas con asistió/faltó/recordatorio WhatsApp, CTA ÓPTICA por DM | historias/2026-12-03.jpg | 18034847783855562 |
 
 ## Programado
 | Fecha | Tipo | Tema / pieza | Archivo(s) | CTA |
