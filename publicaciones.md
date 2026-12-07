@@ -39,6 +39,7 @@
 | 02-dic | Encuesta en texto: ¿cuánto tardas en saber cuánto vendiste ayer? (al instante, minutos sumando, preguntarle a alguien, no sé; respuesta por DM) | historias/2026-12-02.jpg | 18019435004985626 |
 | 03-dic | Ópticas (ejemplo): "¿Cuántos pacientes te dejaron plantado?" agenda de citas con asistió/faltó/recordatorio WhatsApp, CTA ÓPTICA por DM | historias/2026-12-03.jpg | 18034847783855562 |
 | 04-dic | Dato útil: antes de pedir tu página web, responde 3 preguntas (qué debe hacer el cliente, qué te preguntan a diario, quién la mantiene), CTA por DM | historias/2026-12-04.jpg | 18123695002959057 |
+| 07-dic | Encuesta en texto: ¿qué tarea te quita más tiempo cada semana? (cobrar pagos, responder WhatsApp, contar inventario, armar reportes; respuesta por DM) | historias/2026-12-07.jpg | 18074365640610342 |
 
 ## Programado
 | Fecha | Tipo | Tema / pieza | Archivo(s) | CTA |
