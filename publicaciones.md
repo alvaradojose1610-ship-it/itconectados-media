@@ -42,14 +42,17 @@
 | 07-dic | Encuesta en texto: ¿qué tarea te quita más tiempo cada semana? (cobrar pagos, responder WhatsApp, contar inventario, armar reportes; respuesta por DM) | historias/2026-12-07.jpg | 18074365640610342 |
 | 08-dic | Ópticas (ejemplo): "¿Te enteras de que se acabó cuando el cliente la pide?" inventario de monturas con aviso de stock bajo, CTA ÓPTICA por DM | historias/2026-12-08.jpg | 18150648832566886 |
 | 09-dic | Dato útil: una prueba para esta semana (anota tareas repetidas, marca las que solo pasan datos, esas se automatizan primero), CTA por DM | historias/2026-12-09.jpg | 17987782679901651 |
+| 10-dic | Teaser "HOY 7:00 PM" del reel Dame una señal | historias/2026-12-10.jpg | 18591066055077311 |
 
 ## Programado
 | Fecha | Tipo | Tema / pieza | Archivo(s) | CTA |
 |---|---|---|---|---|
 | Jue 10-dic 19:00 | Reel | "Dame una señal" (5 señales de que necesitas un sistema) | reels-dic/reel_senal.mp4 | SISTEMA |
+| Vie 11-dic 19:00 | Reel | ¿Se puede automatizar? Ep. 1: cobrarle a los que te deben | reels-dic-3/reel_auto1.mp4 | COBRAR |
 | Sáb 12-dic 19:00 | Reel | Calificando cómo llevas tu negocio (0/10 a 10/10) | reels-dic/reel_notas.mp4 | SISTEMA |
 | Dom 13-dic 19:00 | Carrusel (9 placas) | 7 fugas de dinero en tu negocio (para guardar) | reels-dic-2/carrusel-fugas/ | FUGAS |
+| Lun 14-dic 19:00 | Reel | POV: son las 11 pm y te quieren comprar (catálogo online) | reels-dic-3/reel_11pm.mp4 | CATÁLOGO |
 | Mar 15-dic 19:00 | Reel | POV ópticas: "el paciente jura que ya te pagó" (historial y cuentas por cobrar) | reels-dic-2/reel_pagos.mp4 | COBROS |
 
 ## Temas ya usados (no repetir antes de 14 días)
-tasa BCV / precios en Bs (11, 13 y 16-nov) · cuaderno de fórmulas en óptica (5, 17 y 18-nov) · inventario con QR (5, 14 y 18-nov) · cotizaciones online (10 y 16-nov) · señales de que necesitas un sistema (10-dic) · calificaciones 0/10-10/10 (12-dic) · fugas de dinero: fiado, tasa, caja (13-dic) · ópticas cobros y abonos (15-dic)
+tasa BCV / precios en Bs (11, 13 y 16-nov) · cuaderno de fórmulas en óptica (5, 17 y 18-nov) · inventario con QR (5, 14 y 18-nov) · cotizaciones online (10 y 16-nov) · señales de que necesitas un sistema (10-dic) · calificaciones 0/10-10/10 (12-dic) · fugas de dinero: fiado, tasa, caja (13-dic) · ópticas cobros y abonos (15-dic) · cobros por WhatsApp (11-dic) · catálogo fuera de horario (14-dic)

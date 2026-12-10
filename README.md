@@ -2,6 +2,35 @@
 
 Imágenes y videos que se publican en Instagram (@itconectados). Hay una carpeta por pieza.
 
+## Línea editorial y visual (10-dic-2026, manda sobre todo lo anterior)
+
+**Una sola idea de marca:** *"Tu negocio, en una sola pantalla."* IT Conectados es el aliado que le quita al dueño de negocio venezolano el cuaderno, el Excel y la calculadora. Cada pieza muestra UN dolor real y cómo un sistema lo resuelve. Hablamos como un amigo que sabe de tecnología: cercano, con humor venezolano, sin tecnicismos y con tuteo.
+
+**Ritmo:** 1 post al día (reel o carrusel, a las 7:00 pm de Caracas) + 1 historia diaria a las 9:41 am. Por semana: 4-5 reels, 1-2 carruseles para guardar.
+
+**Series fijas (siempre con el mismo nombre y la misma etiqueta naranja arriba):**
+1. **¿SE PUEDE AUTOMATIZAR? · EP. N**: una tarea del público, "SÍ" gigante y 3 pasos. Cierra pidiendo la próxima tarea en comentarios.
+2. **DAME UNA SEÑAL / SEÑAL #N**: 5 señales con humor, pensado para enviarlo al socio.
+3. **POV**: una situación de dueño de negocio (11 pm, tasa nueva, paciente que "ya pagó") y cómo se ve con el sistema.
+4. **CALIFICANDO**: notas de 0/10 a 10/10 a cómo se hacen las cosas hoy.
+5. **ANTES / DESPUÉS** y **PROYECTO REAL** (Tío Jaime, Encajas, GPar), con pantallas reales y datos de ejemplo.
+6. **Carrusel GUÁRDALO**: listas de 7 (fugas, errores, tareas), 9 placas.
+
+**Pilares por semana:** A) cualquier negocio y automatización 50% · B) ópticas 30% · C) proyectos reales 20%. Nunca 2 días seguidos del mismo pilar.
+
+**Visual (igual en reels, carruseles e historias):**
+- Fondo oscuro #111318 con cuadrícula sutil; Poppins ExtraBold grande; palabra clave con resaltador lima #D7FF3A y texto negro.
+- Etiqueta de serie en píldora naranja #FF5A1F arriba. Tarjetas papel #F4F3EF con borde negro y sombra violeta #6C4BFF.
+- Cierre siempre igual: frase + "Comenta PALABRA…" + píldora violeta @itconectados. Barra de progreso lima abajo en los reels.
+- Pantallas de sistemas con la etiqueta "Datos de ejemplo". Sin emojis dentro de imágenes (la fuente no los dibuja).
+- Generador y plantillas: reels-dic/src (engine.py). Material real: material/demo_opticas_64s.mp4.
+
+**Reel:** 10-15 s, gancho de 3-6 palabras gigantes en el cuadro 1 (dolor o resultado), producto o solución en pantalla antes del segundo 3, un solo beneficio, CTA en los últimos 2-3 s. Sin voz; música original sintetizada.
+
+**Descripción:** gancho en la línea 1 · palabras clave de búsqueda (sistema de inventario, software para ópticas, página web, Venezuela) · una pregunta · "💬 Comenta PALABRA…" · "📲 Envíaselo a…" cuando aplique · "Síguenos en @itconectados…" · 2-3 hashtags.
+
+**Qué medimos cada semana:** compartidos y guardados por pieza, % de salto en 3 s, alcance de no seguidores, seguidores nuevos y comentarios con palabra clave (= oportunidades de venta).
+
 ## Guía de contenido (léela antes de diseñar)
 
 ### Objetivo
