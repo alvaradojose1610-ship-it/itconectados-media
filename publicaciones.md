@@ -48,6 +48,8 @@
 |---|---|---|---|---|
 | Jue 10-dic 19:00 | Reel | "Dame una señal" (5 señales de que necesitas un sistema) | reels-dic/reel_senal.mp4 | SISTEMA |
 | Sáb 12-dic 19:00 | Reel | Calificando cómo llevas tu negocio (0/10 a 10/10) | reels-dic/reel_notas.mp4 | SISTEMA |
+| Dom 13-dic 19:00 | Carrusel (9 placas) | 7 fugas de dinero en tu negocio (para guardar) | reels-dic-2/carrusel-fugas/ | FUGAS |
+| Mar 15-dic 19:00 | Reel | POV ópticas: "el paciente jura que ya te pagó" (historial y cuentas por cobrar) | reels-dic-2/reel_pagos.mp4 | COBROS |
 
 ## Temas ya usados (no repetir antes de 14 días)
-tasa BCV / precios en Bs (11, 13 y 16-nov) · cuaderno de fórmulas en óptica (5, 17 y 18-nov) · inventario con QR (5, 14 y 18-nov) · cotizaciones online (10 y 16-nov)
+tasa BCV / precios en Bs (11, 13 y 16-nov) · cuaderno de fórmulas en óptica (5, 17 y 18-nov) · inventario con QR (5, 14 y 18-nov) · cotizaciones online (10 y 16-nov) · señales de que necesitas un sistema (10-dic) · calificaciones 0/10-10/10 (12-dic) · fugas de dinero: fiado, tasa, caja (13-dic) · ópticas cobros y abonos (15-dic)
