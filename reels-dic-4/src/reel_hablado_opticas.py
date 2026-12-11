@@ -97,7 +97,7 @@ S = [
     (s_hook, VD[0]),
     (screen_scene("inicio", "Tu día completo", "completo", LINES[1], "vendido cobrado deben"), VD[1]),
     (screen_scene("pacientes", "Cada paciente y lo que debe", "debe", LINES[2], "debe clic"), VD[2]),
-    (screen_scene("monturas", "Monturas con stock real", "stock", LINES[3], "stock qr"), VD[3]),
+    (screen_scene("monturas", "Monturas con inventario real", "inventario", LINES[3], "inventario qr"), VD[3]),
     (screen_scene("ventas", "¿Pagada o pendiente?", "pendiente", LINES[4], "pagada pendiente"), VD[4]),
     (s_end, VD[5] + 1.0),
 ]
