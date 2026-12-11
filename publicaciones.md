@@ -53,7 +53,7 @@
 | Dom 13-dic 19:00 | Carrusel (9 placas) | 7 fugas de dinero en tu negocio (para guardar) | reels-dic-2/carrusel-fugas/ | FUGAS |
 | Lun 14-dic 19:00 | Reel | POV: son las 11 pm y te quieren comprar (catálogo online) | reels-dic-3/reel_11pm.mp4 | CATÁLOGO |
 | Mar 15-dic 19:00 | Reel | POV ópticas: "el paciente jura que ya te pagó" (historial y cuentas por cobrar) | reels-dic-2/reel_pagos.mp4 | COBROS |
-| Jue 17-dic 19:00 | Reel HABLADO (voz IA) | Ópticas: "¿Tu óptica todavía vive en un cuaderno?" (inicio, pacientes, monturas, ventas en 24 s con voz y subtítulos) | reels-dic-4/reel_hablado_opticas.mp4 + caption_hablado_opticas.txt (marcar is_ai_generated) | ÓPTICA |
+| Jue 17-dic 19:00 | Reel HABLADO (voz clonada de la esposa de Jose, con su permiso) | Ópticas: "¿Tu óptica todavía vive en un cuaderno?" (inicio, pacientes, monturas, ventas en 24 s con voz y subtítulos, 31 s) | reels-dic-4/reel_hablado_opticas.mp4 + caption_hablado_opticas.txt (marcar is_ai_generated) | ÓPTICA |
 
 ## Temas ya usados (no repetir antes de 14 días)
 tasa BCV / precios en Bs (11, 13 y 16-nov) · cuaderno de fórmulas en óptica (5, 17 y 18-nov) · inventario con QR (5, 14 y 18-nov) · cotizaciones online (10 y 16-nov) · señales de que necesitas un sistema (10-dic) · calificaciones 0/10-10/10 (12-dic) · fugas de dinero: fiado, tasa, caja (13-dic) · ópticas cobros y abonos (15-dic) · cobros por WhatsApp (11-dic) · catálogo fuera de horario (14-dic) · óptica en una sola pantalla, reel hablado (17-dic)
