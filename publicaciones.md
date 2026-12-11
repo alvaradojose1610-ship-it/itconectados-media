@@ -43,6 +43,7 @@
 | 08-dic | Ópticas (ejemplo): "¿Te enteras de que se acabó cuando el cliente la pide?" inventario de monturas con aviso de stock bajo, CTA ÓPTICA por DM | historias/2026-12-08.jpg | 18150648832566886 |
 | 09-dic | Dato útil: una prueba para esta semana (anota tareas repetidas, marca las que solo pasan datos, esas se automatizan primero), CTA por DM | historias/2026-12-09.jpg | 17987782679901651 |
 | 10-dic | Teaser "HOY 7:00 PM" del reel Dame una señal | historias/2026-12-10.jpg | 18591066055077311 |
+| 11-dic | Teaser "HOY 7:00 PM" del reel ¿Se puede automatizar? Ep. 1: cobrarle a los que te deben | historias/2026-12-11.jpg | pendiente |
 
 ## Programado
 | Fecha | Tipo | Tema / pieza | Archivo(s) | CTA |
