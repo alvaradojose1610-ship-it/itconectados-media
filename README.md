@@ -16,6 +16,8 @@ Imágenes y videos que se publican en Instagram (@itconectados). Hay una carpeta
 5. **ANTES / DESPUÉS** y **PROYECTO REAL** (Tío Jaime, Encajas, GPar), con pantallas reales y datos de ejemplo.
 6. **Carrusel GUÁRDALO**: listas de 7 (fugas, errores, tareas), 9 placas.
 
+**Temporada 1 de "¿Se puede automatizar?" (un episodio cada viernes):** Ep. 1 cobrarle a los que te deben (11-dic) · Ep. 2 cambiar todos los precios con la tasa del día · Ep. 3 confirmar citas por WhatsApp para que no te dejen plantado · Ep. 4 que te avise cuando se está acabando la mercancía · Ep. 5 saber cuánto vendiste ayer sin sumar nada · Ep. 6 recuperar a los clientes que no vuelven. Si en comentarios piden otra tarea, esa entra de primera en el siguiente episodio y se le menciona.
+
 **Pilares por semana:** A) cualquier negocio y automatización 50% · B) ópticas 30% · C) proyectos reales 20%. Nunca 2 días seguidos del mismo pilar.
 
 **Visual (igual en reels, carruseles e historias):**
