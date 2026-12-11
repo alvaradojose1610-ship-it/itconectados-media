@@ -29,6 +29,8 @@ Imágenes y videos que se publican en Instagram (@itconectados). Hay una carpeta
 
 **Descripción:** gancho en la línea 1 · palabras clave de búsqueda (sistema de inventario, software para ópticas, página web, Venezuela) · una pregunta · "💬 Comenta PALABRA…" · "📲 Envíaselo a…" cuando aplique · "Síguenos en @itconectados…" · 2-3 hashtags.
 
+**Datos 11-dic:** "Dame una señal" (10-dic): 78 de alcance, 93 vistas, 76% de salto en 3 s, 3,5 s de vista media, 1 compartido. El gancho genérico no retiene. En los próximos reels: el cuadro 1 debe mostrar ya el dolor concreto con un elemento visual (pantalla, chat, cifra tachada), no solo una frase; probar 2-3 ganchos del mismo reel como Trial Reels (trial_params) cuando la cuenta lo permita.
+
 **Qué medimos cada semana:** compartidos y guardados por pieza, % de salto en 3 s, alcance de no seguidores, seguidores nuevos y comentarios con palabra clave (= oportunidades de venta).
 
 ## Guía de contenido (léela antes de diseñar)
