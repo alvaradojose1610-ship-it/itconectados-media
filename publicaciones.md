@@ -44,6 +44,7 @@
 | 09-dic | Dato útil: una prueba para esta semana (anota tareas repetidas, marca las que solo pasan datos, esas se automatizan primero), CTA por DM | historias/2026-12-09.jpg | 17987782679901651 |
 | 10-dic | Teaser "HOY 7:00 PM" del reel Dame una señal | historias/2026-12-10.jpg | 18591066055077311 |
 | 11-dic | Teaser "HOY 7:00 PM" del reel ¿Se puede automatizar? Ep. 1: cobrarle a los que te deben | historias/2026-12-11.jpg | 18161696326518561 |
+| 12-dic | Teaser "HOY 7:00 PM" del reel Calificando cómo llevas tu negocio (tarjeta con cuaderno, Excel, memoria y sistema en ?/10) | historias/2026-12-12.jpg | (pendiente) |
 
 ## Programado
 | Fecha | Tipo | Tema / pieza | Archivo(s) | CTA |
