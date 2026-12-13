@@ -45,6 +45,7 @@
 | 10-dic | Teaser "HOY 7:00 PM" del reel Dame una señal | historias/2026-12-10.jpg | 18591066055077311 |
 | 11-dic | Teaser "HOY 7:00 PM" del reel ¿Se puede automatizar? Ep. 1: cobrarle a los que te deben | historias/2026-12-11.jpg | 18161696326518561 |
 | 12-dic | Teaser "HOY 7:00 PM" del reel Calificando cómo llevas tu negocio (tarjeta con cuaderno, Excel, memoria y sistema en ?/10) | historias/2026-12-12.jpg | 18089830130530662 |
+| 13-dic | Teaser "HOY 7:00 PM" del carrusel 7 fugas de dinero en tu negocio (tarjeta con 3 fugas + "+4 más esta noche", CTA guardarlo) | historias/2026-12-13.jpg | (pendiente) |
 
 ## Programado
 | Fecha | Tipo | Tema / pieza | Archivo(s) | CTA |
