@@ -48,6 +48,7 @@
 | 13-dic | Teaser "HOY 7:00 PM" del carrusel 7 fugas de dinero en tu negocio (tarjeta con 3 fugas + "+4 más esta noche", CTA guardarlo) | historias/2026-12-13.jpg | 17892459432511869 |
 | 14-dic | Teaser "HOY 7:00 PM" del reel POV: son las 11 pm y te quieren comprar (chat de cliente nuevo 11:04 pm sin respuesta) | historias/2026-12-14.jpg | 17973590355206333 |
 | 15-dic | Teaser "HOY 7:00 PM" del reel POV ópticas: el paciente jura que ya te pagó (chat "yo ya te pagué todo" + cuaderno ¿pagado? ¿pendiente?) | historias/2026-12-15.jpg | 18040360076892885 |
+| 16-dic | Teaser "HOY 7:00 PM" del reel PROYECTO REAL Tío Jaime: ¿20 fotos de telas por WhatsApp? (chat "¿Y en gris? ¿Y en azul?" + elige el color y la foto cambia) | historias/2026-12-16.jpg | pendiente |
 
 ## Programado
 | Fecha | Tipo | Tema / pieza | Archivo(s) | CTA |
