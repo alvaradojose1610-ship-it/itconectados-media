@@ -2,7 +2,50 @@
 
 Imágenes y videos que se publican en Instagram (@itconectados). Hay una carpeta por pieza.
 
-## Línea editorial y visual (10-dic-2026, manda sobre todo lo anterior)
+## Línea editorial: Adiós al cuaderno (desde el 18-dic-2026, manda sobre TODO lo de abajo)
+
+Pedido de Jose (16-dic-2026). Desde el viernes 18-dic la cuenta sigue la serie **"Adiós al cuaderno"** en lugar de la línea anterior. Las secciones de más abajo quedan solo como historial; donde choquen con esta, gana esta.
+
+**La idea:** todo negocio venezolano tiene un cuaderno (el del fiado, el de las citas, el de la caja, el de las fórmulas). Cada episodio le quita el suyo a un negocio y muestra la **pantalla real** del sistema que lo reemplaza.
+
+**Estilo (reels, carruseles e historias):**
+- Hoja de cuaderno escolar: papel claro, renglones azul claro, margen rojo a la izquierda.
+- Letra a mano en bolígrafo azul; tachones y correcciones en rojo.
+- El cuaderno habla en primera persona ("Yo soy el cuaderno de la caja...").
+- La hoja se arranca y aparece la pantalla real del sistema, con la etiqueta **"Datos de ejemplo"**.
+- Cierre siempre igual: **"Adiós, cuaderno."**
+
+**Prohibido:** caras o personas, fotos de stock, degradados, emojis dentro de las imágenes. La clínica oftalmológica cliente no se nombra (tampoco Sixto). No inventar precios, métricas, testimonios ni funciones.
+
+**Reglas de publicación:**
+- Máximo **un post de feed al día** (reel o carrusel). Historias aparte, una diaria.
+- **No repetir tema en 14 días** (ver "Temas ya usados" en publicaciones.md).
+- Descripciones distintas entre sí, escritas como habla el cuaderno o como cuenta el episodio. **Sin** "Comenta...", "Envíaselo a...", "Síguenos..." y **sin bloques de hashtags** (como mucho 1-2 palabras clave naturales en el texto).
+- Las piezas listas de Jose vienen con su `caption.txt`: se publica ese texto tal cual.
+
+**Piezas listas (hechas por Jose, cada una con caption.txt; se suben a `adios-al-cuaderno/` en este repo):**
+| Fecha | Hora Caracas | Pieza |
+|---|---|---|
+| Vie 18-dic | 7:00 pm | Carrusel lanzamiento de la serie |
+| Sáb 19-dic | 7:00 pm | Reel Ep. 1: el cuaderno del consultorio |
+| Dom 20-dic | 7:00 pm | Reel "Confesiones de un cuaderno" |
+| Lun 21-dic | 7:00 pm | Carrusel Ep. 2: la academia |
+| Jue 24-dic | 11:00 am | Carrusel "Carta al Niño Jesús" (del cuaderno) |
+| Lun 28-dic | 7:00 pm | Reel Ep. 3: la caja de la óptica |
+
+**Por producir en el mismo estilo:**
+| Fecha | Hora | Pieza |
+|---|---|---|
+| Sáb 26-dic | 7:00 pm | Reel "Mientras comes hallacas" (lo que el sistema hace solo mientras el dueño celebra) |
+| Mar 29-dic | 7:00 pm | Carrusel "7 tareas que salen del cuaderno en 2027" |
+| Mié 30-dic | 7:00 pm | Reel Collab con Tío Jaime (o GPar): su cuaderno de pedidos y colores vs. la tienda online. Reaprovechar las pantallas de `reels-dic-5/reel_tiojaime_color.mp4` (el reel viejo no salió el 16) rehechas en estilo cuaderno. Invitar a la cuenta del cliente como colaborador si Windsor lo permite. |
+| Jue 31-dic | 7:00 pm | Carrusel "2026 sin cuaderno" (cierre de año) |
+
+Días libres de la serie (22, 23, 25, 27-dic): se pueden dejar sin post o cubrir con una pieza corta en estilo cuaderno; nunca con el estilo viejo.
+
+---
+
+## Línea editorial y visual anterior (10-dic-2026; reemplazada desde el 18-dic por "Adiós al cuaderno")
 
 **Una sola idea de marca:** *"Tu negocio, en una sola pantalla."* IT Conectados es el aliado que le quita al dueño de negocio venezolano el cuaderno, el Excel y la calculadora. Cada pieza muestra UN dolor real y cómo un sistema lo resuelve. Hablamos como un amigo que sabe de tecnología: cercano, con humor venezolano, sin tecnicismos y con tuteo.
 

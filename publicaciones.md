@@ -6,7 +6,8 @@
 1. **Nunca** publicar dos veces el mismo archivo (mismo .mp4/.jpg) ni la misma descripción. Antes de publicar, compara con esta tabla y con lo que devuelve Windsor (`media_caption` de los últimos 30 días). Si ya está, NO publiques y avisa.
 2. **Máximo 1 post de feed/reel por día.** Si ya salió uno hoy (según Windsor), no publiques: reprograma y avisa.
 3. **No repetir el mismo tema/pilar en días seguidos** (ej.: dos reels de Ópticas el 17 y 18-nov). Deja al menos 3 días entre piezas del mismo tema.
-4. **No repetir el mismo gancho, la misma idea ni la misma palabra clave de CTA en menos de 14 días** (ej.: "tasa BCV", "cuaderno", "Comenta SISTEMA").
+4. **No repetir el mismo gancho ni la misma idea en menos de 14 días** (ej.: "tasa BCV"). Desde el 18-dic la palabra "cuaderno" es el hilo de la serie y sí se repite; lo que no se repite es el negocio o la tarea de cada episodio.
+7. **Desde el 18-dic:** descripciones sin "Comenta…", "Envíaselo…", "Síguenos…" ni bloques de hashtags (ver README, "Adiós al cuaderno").
 5. **Historias:** no promocionar el mismo post más de una vez; no repetir la misma imagen de historia.
 6. Antes de crear una tarea de publicación, revisa con `list_triggers` que no exista ya otra para la misma pieza.
 
@@ -59,10 +60,24 @@
 | Dom 13-dic 19:00 | Carrusel (9 placas) | 7 fugas de dinero en tu negocio (para guardar) | reels-dic-2/carrusel-fugas/ | FUGAS |
 | Lun 14-dic 19:00 | Reel | POV: son las 11 pm y te quieren comprar (catálogo online) | reels-dic-3/reel_11pm.mp4 | CATÁLOGO |
 | Mar 15-dic 19:00 | Reel | POV ópticas: "el paciente jura que ya te pagó" (historial y cuentas por cobrar) | reels-dic-2/reel_pagos.mp4 | COBROS |
-| Mié 16-dic 19:00 | Reel | PROYECTO REAL Tío Jaime: "¿20 fotos de telas por WhatsApp?" el cliente elige el color en la tienda online | reels-dic-5/reel_tiojaime_color.mp4 + caption_tiojaime_color.txt | TIENDA |
+| Mié 16-dic 19:00 | Reel | PROYECTO REAL Tío Jaime: "¿20 fotos de telas por WhatsApp?" el cliente elige el color en la tienda online | reels-dic-5/reel_tiojaime_color.mp4 + caption_tiojaime_color.txt | TIENDA  ⚠️ NO SALIÓ (error). No se publica tal cual: sus pantallas se reaprovechan en el Collab Tío Jaime del 30-dic en estilo cuaderno. |
 | Jue 17-dic 19:00 | Reel HABLADO (voz oficial venezolana, ver reels-dic-4/VOZ.md) | Ópticas: "¿Tu óptica todavía vive en un cuaderno?" (inicio, pacientes, monturas, ventas con voz y subtítulos, 32 s) | reels-dic-4/reel_hablado_opticas.mp4 + caption_hablado_opticas.txt (marcar is_ai_generated) | ÓPTICA |
-| Vie 18-dic 19:00 | Reel | ¿Se puede automatizar? Ep. 2: cambiar todos los precios con la tasa del día (tasa BCV cada mañana, precios en Bs, tienda online al día) | reels-dic-6/reel_auto2.mp4 + caption_auto2.txt | TASA |
-| Sáb 19-dic 19:00 | Carrusel GUÁRDALO (9 placas) | 7 cosas que tu página web debe hacer por ti (ejemplos reales GPar, Tío Jaime, Encajas) | reels-dic-6/carrusel-web/ + caption_web.txt | WEB |
+| Vie 18-dic 19:00 | Reel | ¿Se puede automatizar? Ep. 2: cambiar todos los precios con la tasa del día (tasa BCV cada mañana, precios en Bs, tienda online al día) | reels-dic-6/reel_auto2.mp4 + caption_auto2.txt | TASA ⚠️ Estilo viejo: se SUSTITUYE por la pieza de "Adiós al cuaderno" de ese día en cuanto estén los archivos (ver abajo). Solo sale si las piezas no llegan a tiempo. |
+| Sáb 19-dic 19:00 | Carrusel GUÁRDALO (9 placas) | 7 cosas que tu página web debe hacer por ti (ejemplos reales GPar, Tío Jaime, Encajas) | reels-dic-6/carrusel-web/ + caption_web.txt | WEB ⚠️ Estilo viejo: se SUSTITUYE por la pieza de "Adiós al cuaderno" de ese día en cuanto estén los archivos (ver abajo). Solo sale si las piezas no llegan a tiempo. |
+
+### Serie "Adiós al cuaderno" (manda desde el 18-dic; ver README)
+| Fecha | Hora | Tipo | Pieza | Archivo(s) | Estado |
+|---|---|---|---|---|---|
+| Vie 18-dic | 19:00 | Carrusel | Lanzamiento de la serie | adios-al-cuaderno/ (pieza de Jose + caption.txt) | Esperando archivos |
+| Sáb 19-dic | 19:00 | Reel | Ep. 1: el cuaderno del consultorio | adios-al-cuaderno/ | Esperando archivos |
+| Dom 20-dic | 19:00 | Reel | Confesiones de un cuaderno | adios-al-cuaderno/ | Esperando archivos |
+| Lun 21-dic | 19:00 | Carrusel | Ep. 2: la academia | adios-al-cuaderno/ | Esperando archivos |
+| Jue 24-dic | 11:00 | Carrusel | Carta al Niño Jesús | adios-al-cuaderno/ | Esperando archivos |
+| Sáb 26-dic | 19:00 | Reel | Mientras comes hallacas | por producir | Por producir |
+| Lun 28-dic | 19:00 | Reel | Ep. 3: la caja de la óptica | adios-al-cuaderno/ | Esperando archivos |
+| Mar 29-dic | 19:00 | Carrusel | 7 tareas que salen del cuaderno en 2027 | por producir | Por producir |
+| Mié 30-dic | 19:00 | Reel Collab | Tío Jaime (o GPar): adiós al cuaderno de pedidos | por producir (reusar pantallas de reels-dic-5) | Por producir |
+| Jue 31-dic | 19:00 | Carrusel | 2026 sin cuaderno | por producir | Por producir |
 
 ## Temas ya usados (no repetir antes de 14 días)
 tasa BCV / precios en Bs (11, 13 y 16-nov) · cuaderno de fórmulas en óptica (5, 17 y 18-nov) · inventario con QR (5, 14 y 18-nov) · cotizaciones online (10 y 16-nov) · señales de que necesitas un sistema (10-dic) · calificaciones 0/10-10/10 (12-dic) · fugas de dinero: fiado, tasa, caja (13-dic) · ópticas cobros y abonos (15-dic) · cobros por WhatsApp (11-dic) · catálogo fuera de horario (14-dic) · óptica en una sola pantalla, reel hablado (17-dic) · mueble en su color / tienda online Tío Jaime (16-dic) · tasa del día automática, ¿Se puede automatizar? Ep. 2 (18-dic) · checklist de página web con proyectos reales (19-dic)
