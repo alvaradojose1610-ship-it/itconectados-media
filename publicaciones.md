@@ -50,7 +50,7 @@
 | 14-dic | Teaser "HOY 7:00 PM" del reel POV: son las 11 pm y te quieren comprar (chat de cliente nuevo 11:04 pm sin respuesta) | historias/2026-12-14.jpg | 17973590355206333 |
 | 15-dic | Teaser "HOY 7:00 PM" del reel POV ópticas: el paciente jura que ya te pagó (chat "yo ya te pagué todo" + cuaderno ¿pagado? ¿pendiente?) | historias/2026-12-15.jpg | 18040360076892885 |
 | 16-dic | Teaser "HOY 7:00 PM" del reel PROYECTO REAL Tío Jaime: ¿20 fotos de telas por WhatsApp? (chat "¿Y en gris? ¿Y en azul?" + elige el color y la foto cambia) | historias/2026-12-16.jpg | pendiente |
-| 17-dic | Teaser "HOY 7:00 PM" del reel hablado ópticas ¿Tu óptica todavía vive en un cuaderno? (pantalla de inicio del sistema con datos de ejemplo, "Esta noche, en el reel con voz") | historias/2026-12-17.jpg | pendiente |
+| 17-dic | Teaser "HOY 7:00 PM" del reel hablado ópticas ¿Tu óptica todavía vive en un cuaderno? (pantalla de inicio del sistema con datos de ejemplo, "Esta noche, en el reel con voz") | historias/2026-12-17.jpg | 18439521571144188 |
 
 ## Programado
 | Fecha | Tipo | Tema / pieza | Archivo(s) | CTA |
