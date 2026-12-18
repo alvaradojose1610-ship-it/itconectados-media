@@ -70,7 +70,7 @@
 | Fecha | Hora | Tipo | Pieza | Archivo(s) | Estado |
 |---|---|---|---|---|---|
 | Vie 18-dic | 19:00 | Carrusel (8 placas) | Lanzamiento de la serie (hecho por Claude el 18-dic; la carpeta de Jose no llegó) | adios-al-cuaderno/2026-12-18-lanzamiento/ + caption.txt | PROGRAMADO (trig_01JhfbcKLXPChRC7ySzEfxLf). El reel viejo Ep. 2 tasa quedó DESACTIVADO. |
-| Sáb 19-dic | 19:00 | Reel | Ep. 1: el cuaderno de citas del consultorio (lo produce Claude el 18-dic con las pantallas de la agenda de Pedidos ITC) | adios-al-cuaderno/2026-12-19-ep1-consultorio/ | EN PRODUCCIÓN: no producir otro; sustituye al carrusel web viejo |
+| Sáb 19-dic | 19:00 | Reel | Ep. 1: el cuaderno de citas del consultorio (lo produce Claude el 18-dic con las pantallas de la agenda de Pedidos ITC) | adios-al-cuaderno/2026-12-19-ep1-consultorio/ (reel 26 s + portada + caption.txt) | PROGRAMADO. El carrusel viejo "7 cosas que tu página web debe hacer" quedó DESACTIVADO (se puede usar más adelante, rehecho en estilo cuaderno). |
 | Dom 20-dic | 19:00 | Reel | Confesiones de un cuaderno | adios-al-cuaderno/ | Esperando archivos |
 | Lun 21-dic | 19:00 | Carrusel | Ep. 2: la academia | adios-al-cuaderno/ | Esperando archivos |
 | Jue 24-dic | 11:00 | Carrusel | Carta al Niño Jesús | adios-al-cuaderno/ | Esperando archivos |
@@ -81,4 +81,4 @@
 | Jue 31-dic | 19:00 | Carrusel | 2026 sin cuaderno | por producir | Por producir |
 
 ## Temas ya usados (no repetir antes de 14 días)
-tasa BCV / precios en Bs (11, 13 y 16-nov) · cuaderno de fórmulas en óptica (5, 17 y 18-nov) · inventario con QR (5, 14 y 18-nov) · cotizaciones online (10 y 16-nov) · señales de que necesitas un sistema (10-dic) · calificaciones 0/10-10/10 (12-dic) · fugas de dinero: fiado, tasa, caja (13-dic) · ópticas cobros y abonos (15-dic) · cobros por WhatsApp (11-dic) · catálogo fuera de horario (14-dic) · óptica en una sola pantalla, reel hablado (17-dic) · mueble en su color / tienda online Tío Jaime (16-dic) · tasa del día automática, ¿Se puede automatizar? Ep. 2 (18-dic) · checklist de página web con proyectos reales (19-dic)
+tasa BCV / precios en Bs (11, 13 y 16-nov) · cuaderno de fórmulas en óptica (5, 17 y 18-nov) · inventario con QR (5, 14 y 18-nov) · cotizaciones online (10 y 16-nov) · señales de que necesitas un sistema (10-dic) · calificaciones 0/10-10/10 (12-dic) · fugas de dinero: fiado, tasa, caja (13-dic) · ópticas cobros y abonos (15-dic) · cobros por WhatsApp (11-dic) · catálogo fuera de horario (14-dic) · óptica en una sola pantalla, reel hablado (17-dic) · mueble en su color / tienda online Tío Jaime (16-dic) · tasa del día automática, ¿Se puede automatizar? Ep. 2 (18-dic) · (tasa del día Ep. 2 y checklist web NO salieron: siguen disponibles) · lanzamiento Adiós al cuaderno: fiado, citas, caja (18-dic) · agenda de citas de consultorio, depósito y cancelación (19-dic)
