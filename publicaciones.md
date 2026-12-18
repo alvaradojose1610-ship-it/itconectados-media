@@ -25,6 +25,7 @@
 | 17-nov | Reel | POV óptica: fórmula en cuaderno | pov/reel_pov_optica_formula.mp4 | (etiquetar) | https://www.instagram.com/reel/Df3ApyOgmW7/ |
 | 18-nov | Reel | Ópticas: un día con el sistema | reel1_opticas_dia_con_el_sistema.mp4 | DEMO | https://www.instagram.com/reel/Df5sh3Sjrq5/ |
 | 20-nov | Imagen | Cuello de botella ("jefe, ¿y esto?") | post_imagen_cuello_de_botella.jpg | SISTEMA | https://www.instagram.com/p/Df-10z3jHcH/ |
+| 18-dic | Carrusel (8) | Adiós al cuaderno: lanzamiento de la serie (fiado, citas, caja) | adios-al-cuaderno/2026-12-18-lanzamiento/ | (pregunta: ¿cuál es el cuaderno que todavía manda?) | media id 18216223846366467 (publicado 19:01 Caracas; permalink en https://www.instagram.com/itconectados/) |
 
 ## Historias
 | Fecha | Promociona / tema | Archivo | Media id |
@@ -70,7 +71,7 @@
 ### Serie "Adiós al cuaderno" (manda desde el 18-dic; ver README)
 | Fecha | Hora | Tipo | Pieza | Archivo(s) | Estado |
 |---|---|---|---|---|---|
-| Vie 18-dic | 19:00 | Carrusel (8 placas) | Lanzamiento de la serie (hecho por Claude el 18-dic; la carpeta de Jose no llegó) | adios-al-cuaderno/2026-12-18-lanzamiento/ + caption.txt | PROGRAMADO (trig_01JhfbcKLXPChRC7ySzEfxLf). El reel viejo Ep. 2 tasa quedó DESACTIVADO. |
+| Vie 18-dic | 19:00 | Carrusel (8 placas) | Lanzamiento de la serie (hecho por Claude el 18-dic; la carpeta de Jose no llegó) | adios-al-cuaderno/2026-12-18-lanzamiento/ + caption.txt | PUBLICADO 18-dic 19:01 (media id 18216223846366467). El reel viejo Ep. 2 tasa quedó DESACTIVADO. |
 | Sáb 19-dic | 19:00 | Reel | Ep. 1: el cuaderno de citas del consultorio (lo produce Claude el 18-dic con las pantallas de la agenda de Pedidos ITC) | adios-al-cuaderno/2026-12-19-ep1-consultorio/ (reel 26 s + portada + caption.txt) | PROGRAMADO. El carrusel viejo "7 cosas que tu página web debe hacer" quedó DESACTIVADO (se puede usar más adelante, rehecho en estilo cuaderno). |
 | Dom 20-dic | 19:00 | Reel (22 s) | Confesiones de un cuaderno: café, el 7 que parece 1, hojas arrancadas, la suma que no cuadra, "si me pierdo se pierde el negocio"; cierra con el panel del día (hecho por Claude el 18-dic) | adios-al-cuaderno/2026-12-20-confesiones/ (reel + portada + caption.txt) | PROGRAMADO |
 | Lun 21-dic | 19:00 | Carrusel (8 placas) | Ep. 2: el cuaderno de la academia deportiva (mensualidades, asistencia, reporte de pago, recibo; pantallas del sistema de academias, hecho por Claude el 18-dic) | adios-al-cuaderno/2026-12-21-ep2-academia/01-08.jpg + caption.txt | PROGRAMADO |
