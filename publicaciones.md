@@ -69,8 +69,8 @@
 ### Serie "Adiós al cuaderno" (manda desde el 18-dic; ver README)
 | Fecha | Hora | Tipo | Pieza | Archivo(s) | Estado |
 |---|---|---|---|---|---|
-| Vie 18-dic | 19:00 | Carrusel | Lanzamiento de la serie | adios-al-cuaderno/ (pieza de Jose + caption.txt) | Esperando archivos |
-| Sáb 19-dic | 19:00 | Reel | Ep. 1: el cuaderno del consultorio | adios-al-cuaderno/ | Esperando archivos |
+| Vie 18-dic | 19:00 | Carrusel (8 placas) | Lanzamiento de la serie (hecho por Claude el 18-dic; la carpeta de Jose no llegó) | adios-al-cuaderno/2026-12-18-lanzamiento/ + caption.txt | PROGRAMADO (trig_01JhfbcKLXPChRC7ySzEfxLf). El reel viejo Ep. 2 tasa quedó DESACTIVADO. |
+| Sáb 19-dic | 19:00 | Reel | Ep. 1: el cuaderno de citas del consultorio (lo produce Claude el 18-dic con las pantallas de la agenda de Pedidos ITC) | adios-al-cuaderno/2026-12-19-ep1-consultorio/ | EN PRODUCCIÓN: no producir otro; sustituye al carrusel web viejo |
 | Dom 20-dic | 19:00 | Reel | Confesiones de un cuaderno | adios-al-cuaderno/ | Esperando archivos |
 | Lun 21-dic | 19:00 | Carrusel | Ep. 2: la academia | adios-al-cuaderno/ | Esperando archivos |
 | Jue 24-dic | 11:00 | Carrusel | Carta al Niño Jesús | adios-al-cuaderno/ | Esperando archivos |
