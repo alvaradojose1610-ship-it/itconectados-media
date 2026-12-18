@@ -1,0 +1,9 @@
+Todo negocio venezolano tiene un cuaderno. El del fiado, el de las citas, el de la caja.
+
+Lo conocemos bien: café derramado, hojas arrancadas y números que nadie recuerda haber escrito. Y aun así, el negocio entero depende de él.
+
+Desde hoy empieza "Adiós al cuaderno". En cada episodio le quitamos el suyo a un negocio y te mostramos la pantalla del sistema que ocupa su lugar, funcionando de verdad (con datos de ejemplo, porque los datos de los clientes no se enseñan).
+
+Mañana a las 7 pm, episodio 1: el cuaderno de citas de un consultorio.
+
+¿Y en tu negocio, cuál es el cuaderno que todavía manda?
