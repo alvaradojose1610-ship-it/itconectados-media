@@ -53,7 +53,7 @@
 | 16-dic | Teaser "HOY 7:00 PM" del reel PROYECTO REAL Tío Jaime: ¿20 fotos de telas por WhatsApp? (chat "¿Y en gris? ¿Y en azul?" + elige el color y la foto cambia) | historias/2026-12-16.jpg | pendiente |
 | 17-dic | Teaser "HOY 7:00 PM" del reel hablado ópticas ¿Tu óptica todavía vive en un cuaderno? (pantalla de inicio del sistema con datos de ejemplo, "Esta noche, en el reel con voz") | historias/2026-12-17.jpg | 18439521571144188 |
 | 18-dic | Adiós al cuaderno: teaser "HOY 7 PM" del carrusel de lanzamiento (hoja de cuaderno: "Yo soy el cuaderno de tu negocio", fiado/citas/caja, "a ~~botarme~~ a jubilarme", "Serie nueva en el perfil", firma Adiós, cuaderno.) | historias/2026-12-18.jpg | 18115040381235123 |
-| 19-dic | Adiós al cuaderno: teaser "HOY 7 PM" del reel Ep. 1 consultorio (hoja: "Soy el cuaderno de citas de un consultorio", "Lunes 8:00: Ana T. y Luisa G. ¡a la misma hora!"; hoja arrancada con la agenda real, Datos de ejemplo, "Esta noche me arrancan la hoja.", firma Adiós, cuaderno.) | historias/2026-12-19.jpg | pendiente |
+| 19-dic | Adiós al cuaderno: teaser "HOY 7 PM" del reel Ep. 1 consultorio (hoja: "Soy el cuaderno de citas de un consultorio", "Lunes 8:00: Ana T. y Luisa G. ¡a la misma hora!"; hoja arrancada con la agenda real, Datos de ejemplo, "Esta noche me arrancan la hoja.", firma Adiós, cuaderno.) | historias/2026-12-19.jpg | 17957595300346352 |
 
 ## Programado
 | Fecha | Tipo | Tema / pieza | Archivo(s) | CTA |
