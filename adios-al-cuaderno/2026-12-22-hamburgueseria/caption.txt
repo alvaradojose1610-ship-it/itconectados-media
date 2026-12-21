@@ -1,0 +1,9 @@
+El cuaderno de pedidos de una hamburguesería, contado por él mismo.
+
+Dos Doble Bacon sin dirección. Un Smash con papas que en realidad era del pedido anterior. Un Pago Móvil que nadie sabe si llegó. Y el cliente escribiendo "¿ya viene?" cada cinco minutos.
+
+Le arrancamos la hoja: cada pedido entra solo al panel con su comprobante, el delivery se calcula por kilómetro con la ubicación que manda el cliente, validas el pago y pasa a cocina con un toque. Y el cliente ve en su propio chat cuándo su pedido está en preparación, listo y en camino. (Las pantallas tienen datos de ejemplo.)
+
+Sirve para hamburgueserías, pizzerías, comida casera o cualquier negocio que despache por delivery.
+
+¿Cuántos pedidos se te enredaron este diciembre?
