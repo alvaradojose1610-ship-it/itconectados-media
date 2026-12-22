@@ -29,7 +29,7 @@
 | 19-dic | Reel (26 s) | Adiós al cuaderno Ep. 1: el cuaderno de citas del consultorio | adios-al-cuaderno/2026-12-19-ep1-consultorio/ | (pregunta: ¿cuántas veces este mes te dejaron el horario vacío?) | publicado 19:02 Caracas (Windsor ok; permalink en https://www.instagram.com/itconectados/) |
 | 20-dic | Reel (22 s) | Adiós al cuaderno: Confesiones de un cuaderno | adios-al-cuaderno/2026-12-20-confesiones/ | (pregunta: ¿cuál de estas confesiones también la haría el cuaderno de tu negocio?) | media id 18164318557507874 (publicado 19:02 Caracas; permalink en https://www.instagram.com/itconectados/) |
 | 21-dic | Carrusel (8) | Adiós al cuaderno Ep. 2: el cuaderno de la academia deportiva | adios-al-cuaderno/2026-12-21-ep2-academia/ | (pregunta: ¿cuántas mensualidades de este mes todavía no sabes si entraron?) | https://www.instagram.com/p/DhOnGfODmk7/ |
-| 22-dic | Reel (27 s) | Adiós al cuaderno: la hamburguesería, pedidos por delivery | adios-al-cuaderno/2026-12-22-hamburgueseria/ | (pregunta: ¿cuántos pedidos se te enredaron este diciembre?) | media id 18378254518245311 (publicado 19:02 Caracas; permalink en https://www.instagram.com/itconectados/) |
+| 22-dic | Reel (27 s) | Adiós al cuaderno: la hamburguesería, pedidos por delivery | adios-al-cuaderno/2026-12-22-hamburgueseria/ | (pregunta: ¿cuántos pedidos se te enredaron este diciembre?) | https://www.instagram.com/reel/DhRL2jnTPcq/ |
 
 ## Historias
 | Fecha | Promociona / tema | Archivo | Media id |
