@@ -32,6 +32,7 @@
 | 22-dic | Reel (27 s) | Adiós al cuaderno: la hamburguesería, pedidos por delivery | adios-al-cuaderno/2026-12-22-hamburgueseria/ | (pregunta: ¿cuántos pedidos se te enredaron este diciembre?) | https://www.instagram.com/reel/DhRL2jnTPcq/ |
 | 23-dic | Carrusel (8) | Adiós al cuaderno: la tienda de ropa, tallas y colores | adios-al-cuaderno/2026-12-23-tienda-ropa/ | (pregunta: ¿cuántas veces hoy te preguntaron "¿hay en otra talla?") | https://www.instagram.com/p/DhTwz1JDjBc/ |
 | 24-dic | Carrusel (6) | Adiós al cuaderno: Carta al Niño Jesús | adios-al-cuaderno/2026-12-24-carta-nino-jesus/ | (pregunta: ¿qué le pedirías tú al Niño Jesús para tu negocio en 2027?) | https://www.instagram.com/p/DhVeljFiGSi/ |
+| 25-dic | Adiós al cuaderno: teaser "HOY 7 PM" del carrusel El amigo secreto del mostrador (hoja: "Nota para hoy:", regalito dibujado, "Anoche jugamos al amigo secreto en el mostrador.", "Calculadora: pilas nuevas.", "¿Y a mí, el cuaderno? Me tocó un reemplazo."; hoja arrancada con "Mi reemplazo suma solo:" y la tarjeta Vendido hoy del panel de Pedidos ITC, Datos de ejemplo; firma Adiós, cuaderno.) | historias/2026-12-25.jpg | pendiente |
 
 ## Historias
 | Fecha | Promociona / tema | Archivo | Media id |
