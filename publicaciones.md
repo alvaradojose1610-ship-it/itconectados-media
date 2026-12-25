@@ -32,7 +32,7 @@
 | 22-dic | Reel (27 s) | Adiós al cuaderno: la hamburguesería, pedidos por delivery | adios-al-cuaderno/2026-12-22-hamburgueseria/ | (pregunta: ¿cuántos pedidos se te enredaron este diciembre?) | https://www.instagram.com/reel/DhRL2jnTPcq/ |
 | 23-dic | Carrusel (8) | Adiós al cuaderno: la tienda de ropa, tallas y colores | adios-al-cuaderno/2026-12-23-tienda-ropa/ | (pregunta: ¿cuántas veces hoy te preguntaron "¿hay en otra talla?") | https://www.instagram.com/p/DhTwz1JDjBc/ |
 | 24-dic | Carrusel (6) | Adiós al cuaderno: Carta al Niño Jesús | adios-al-cuaderno/2026-12-24-carta-nino-jesus/ | (pregunta: ¿qué le pedirías tú al Niño Jesús para tu negocio en 2027?) | https://www.instagram.com/p/DhVeljFiGSi/ |
-| 25-dic | Carrusel (7) | Adiós al cuaderno: El amigo secreto del mostrador | adios-al-cuaderno/2026-12-25-amigo-secreto/ | (pregunta: ¿qué le regalarías tú al que lleva las cuentas de tu negocio?) | media id 18150745870595248 (publicado 19:01 Caracas; permalink en https://www.instagram.com/itconectados/) |
+| 25-dic | Carrusel (7) | Adiós al cuaderno: El amigo secreto del mostrador | adios-al-cuaderno/2026-12-25-amigo-secreto/ | (pregunta: ¿qué le regalarías tú al que lleva las cuentas de tu negocio?) | https://www.instagram.com/p/DhY6QxjjC-q/ |
 
 ## Historias
 | Fecha | Promociona / tema | Archivo | Media id |
