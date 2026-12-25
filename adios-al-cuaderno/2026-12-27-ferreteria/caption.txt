@@ -1,0 +1,9 @@
+Domingo de inventario en la ferretería. Vas por el tornillo 201, alguien pregunta si hay teflón y toca empezar otra vez desde el uno.
+
+El cuaderno dice que hay 12 cintas aislantes. No queda ninguna. Dice que hay 3 candados y aparecieron 17. Y está el clásico "me llevo uno y lo anoto después", que nunca se anotó.
+
+Le arrancamos la hoja: cada producto tiene su cantidad a la vista, los pedidos en línea la descuentan solos, y lo que entra o sale por el mostrador lo ajustas con un toque. Lo agotado no se puede pedir y el sistema te avisa cuando queda poco, para que compres lo que de verdad falta. (Las pantallas tienen datos de ejemplo.)
+
+Sirve para ferreterías, repuestos, bodegas o cualquier negocio que cierre el año contando mercancía.
+
+¿Qué es lo que nunca te cuadra cuando haces inventario?

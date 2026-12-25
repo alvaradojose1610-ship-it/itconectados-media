@@ -1,0 +1,9 @@
+28 de diciembre en la óptica. El cuaderno dice que la caja cuadró. ¡Inocente!
+
+Faltan $20, ya sumamos tres veces y hay un Zelle de $180 que nadie sabe de quién es. Eso no es una broma: es el cierre de cualquier día en que se cobra en efectivo, Pago Móvil, punto y Zelle, y se anota todo en la misma hoja.
+
+Episodio 3 de "Adiós al cuaderno": la caja de la óptica. En el sistema cada cobro queda con su paciente, su venta y su forma de pago. Al cerrar ves cuánto entró por cada medio, el total del día y también los abonos de ventas anteriores. Si quieres, lo exportas a Excel o PDF. (Las pantallas tienen datos de ejemplo.)
+
+Es el software para ópticas que hacemos en IT Conectados, en Venezuela.
+
+¿Cuántas veces sumas la caja antes de que cuadre?
