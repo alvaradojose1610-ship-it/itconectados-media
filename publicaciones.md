@@ -33,7 +33,7 @@
 | 23-dic | Carrusel (8) | Adiós al cuaderno: la tienda de ropa, tallas y colores | adios-al-cuaderno/2026-12-23-tienda-ropa/ | (pregunta: ¿cuántas veces hoy te preguntaron "¿hay en otra talla?") | https://www.instagram.com/p/DhTwz1JDjBc/ |
 | 24-dic | Carrusel (6) | Adiós al cuaderno: Carta al Niño Jesús | adios-al-cuaderno/2026-12-24-carta-nino-jesus/ | (pregunta: ¿qué le pedirías tú al Niño Jesús para tu negocio en 2027?) | https://www.instagram.com/p/DhVeljFiGSi/ |
 | 25-dic | Carrusel (7) | Adiós al cuaderno: El amigo secreto del mostrador | adios-al-cuaderno/2026-12-25-amigo-secreto/ | (pregunta: ¿qué le regalarías tú al que lleva las cuentas de tu negocio?) | https://www.instagram.com/p/DhY6QxjjC-q/ |
-| 26-dic | Reel (19 s) | Adiós al cuaderno: Mientras comes hallacas (repuestos para motos, pedidos con el negocio cerrado) | adios-al-cuaderno/2026-12-26-hallacas/ | (pregunta: ¿cuántos mensajes te llegaron esta Navidad con el negocio cerrado?) | media id 18119245535200209 (publicado 19:01 Caracas; permalink en https://www.instagram.com/itconectados/) |
+| 26-dic | Reel (19 s) | Adiós al cuaderno: Mientras comes hallacas (repuestos para motos, pedidos con el negocio cerrado) | adios-al-cuaderno/2026-12-26-hallacas/ | (pregunta: ¿cuántos mensajes te llegaron esta Navidad con el negocio cerrado?) | https://www.instagram.com/reel/DhbfBeGTCq-/ |
 
 ## Historias
 | Fecha | Promociona / tema | Archivo | Media id |
