@@ -2,7 +2,51 @@
 
 Imágenes y videos que se publican en Instagram (@itconectados). Hay una carpeta por pieza.
 
-## Línea editorial: Adiós al cuaderno (desde el 18-dic-2026, manda sobre TODO lo de abajo)
+## Línea editorial vigente: "Cada post, un mundo distinto" (desde el 28-dic-2026, manda sobre TODO lo de abajo)
+
+Pedido de Jose (27-dic-2026): *"todo es lo mismo, son cuadernos, solamente cambia el texto… algo más dinámico… tenemos que innovar"*. Las series "Adiós al cuaderno" y la de fondo oscuro con resaltador quedan **retiradas**: ni posts ni historias en esos estilos.
+
+**La idea:** lo que se repite es la calidad y el producto real, nunca la plantilla. Cada pieza tiene su propio color, su propia composición y su propio movimiento, y el **sistema de verdad** es el protagonista.
+
+### Formatos que rotan (nunca dos seguidos iguales; máximo 2 del mismo entre 9 posts)
+1. **Maqueta 3D**: un negocio en miniatura construido alrededor de la pantalla real (ej. `estudio/2026-12-28-local-15cm`). Cada rubro con su objeto gigante, su color y su recorrido de cámara.
+2. **Duelo**: pantalla partida, dos formas de hacer lo mismo con contador (ej. `estudio/2026-12-29-duelo-blusa`). Los números se cuentan de verdad en el sistema.
+3. **Guía para guardar**: carrusel útil aunque nunca nos compren, con un paisaje que continúa de placa en placa (ej. `estudio/2026-12-30-google-maps`). Datos verificados en la fuente oficial.
+4. **Producto en primer plano**: foto o pantalla real gigante, cortes al ritmo de la música, casi sin texto.
+5. **Proyecto real**: la web o tienda de un cliente con permiso (Tío Jaime, GPar, Encajas), antes y después.
+6. **Juego**: "pausa el video", "encuentra el error en este inventario", "¿cuál pagó?". El que mira participa.
+7. **Con voz**: la voz oficial (reels-dic-4/VOZ.md) contando una historia corta sobre pantallas en movimiento.
+
+### Reglas que no se negocian
+- **Portada con objeto, pantalla o foto que ocupe más de la mitad.** Prohibidas las portadas de puro texto.
+- **Color de fondo distinto al del post anterior**, y no más de una vez entre los 9 últimos.
+- Movimiento desde el cuadro 0 y **el producto en pantalla antes del segundo 3**. Reels de 10-16 s. El texto cabe en 6 palabras.
+- Cambian también la letra, la música (cada `audio.py` con otro ritmo) y la estructura.
+- Antes de programar: `python3 estudio/lib/revisa_feed.py nueva.jpg -- <9 últimas portadas>` y **mirar** `/tmp/cuadricula.jpg` como si fueras un visitante. Si dice REPITE, o si la cuadrícula se ve monótona, la pieza se rehace.
+- Capturas reales con "datos de ejemplo". No inventar precios, métricas, testimonios ni funciones. No nombrar a Sixto ni a la clínica oftalmológica. Sin caras reconocibles.
+- Un post de feed al día como máximo, y **mejor saltarse un día que publicar algo flojo**.
+- Descripción: primera línea con palabras que la gente busca, texto corto y una sola pregunta al final. Sin bloques de hashtags.
+
+### Estudio (`estudio/`)
+- `lib/maqueta.js`: piezas 3D (teléfono con pantallas y toques, toldo, hamburguesa, moto, planta…). `lib/musica.py`: instrumentos y efectos propios. `lib/film.js`: filma cualquier página con `window.DUR`, `window.ready` y `window.frame(t)`.
+- Probar cuadros: `NODE_PATH=$(npm root -g) node estudio/lib/film.js <pieza>/index.html x --stills 0,2,5 --out /tmp/st` (la ruta de la pieza es relativa a `estudio/`; carruseles con `--w 1080 --h 1350`).
+- Video final: `python3 estudio/<pieza>/audio.py /tmp/a.wav` y luego `... film.js <pieza>/index.html /tmp/reel.mp4 --audio /tmp/a.wav --jobs 4` (unos 2 minutos).
+- Capturas nítidas: `estudio/capturas/` tiene los guiones que recorren Pedidos ITC corriendo local (Postgres local, `prisma db push`, `db:seed`, `next dev -p 3111`).
+- **Copiar una pieza y cambiarle el texto está prohibido**: se reutilizan las herramientas, no el diseño.
+
+### Banco de ideas (tachar al usar, agregar las que salgan de la revisión semanal)
+- Juego: "Pausa cuando el inventario cuadre" (números girando sobre un estante 3D).
+- Maqueta 3D de óptica: unos lentes gigantes que al girar enfocan la pantalla de Óptica 2.0.
+- Año nuevo (31-dic): un 2027 armado con objetos de 27 negocios distintos.
+- Producto en primer plano: uñas (fotos de Glam Nails) y la agenda que se llena al ritmo de la música.
+- Proyecto real: Tío Jaime, el mismo mueble cambiando de color en la tienda online.
+- Duelo de cobranza: 9 mensajes incómodos vs. un recordatorio (academias).
+- Guía: "Qué pedir antes de pagar por una página web", como lista de chequeo de un taller mecánico.
+- Con voz: "Un día de Carlos, el de la hamburguesería", todo contado por notificaciones en la pantalla bloqueada.
+
+---
+
+## [RETIRADA el 27-dic] Línea editorial: Adiós al cuaderno (18 al 27-dic-2026)
 
 Pedido de Jose (16-dic-2026). Desde el viernes 18-dic la cuenta sigue la serie **"Adiós al cuaderno"** en lugar de la línea anterior. Las secciones de más abajo quedan solo como historial; donde choquen con esta, gana esta.
 

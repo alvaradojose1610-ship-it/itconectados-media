@@ -36,6 +36,13 @@
 | 26-dic | Reel (19 s) | Adiós al cuaderno: Mientras comes hallacas (repuestos para motos, pedidos con el negocio cerrado) | adios-al-cuaderno/2026-12-26-hallacas/ | (pregunta: ¿cuántos mensajes te llegaron esta Navidad con el negocio cerrado?) | https://www.instagram.com/reel/DhbfBeGTCq-/ |
 | 27-dic | Carrusel (8) | Adiós al cuaderno: la ferretería, inventario de fin de año | adios-al-cuaderno/2026-12-27-ferreteria/ | (pregunta: ¿qué es lo que nunca te cuadra cuando haces inventario?) | https://www.instagram.com/p/DheD9a6DvP0/ |
 
+### Línea "Cada post, un mundo distinto" (manda desde el 28-dic; ver README)
+| Fecha | Hora | Formato · color | Pieza | Archivo(s) | Estado |
+|---|---|---|---|---|---|
+| Lun 28-dic | 19:00 | Maqueta 3D · amarillo | Reel "Este local mide 15 cm" (hamburguesería, Pedidos ITC) | estudio/2026-12-28-local-15cm/ | Programado. Sustituye al reel Ep. 3 caja de la óptica, que NO sale. |
+| Mar 29-dic | 19:00 | Duelo · rojo y lila | Reel "Vender esta blusa: ¿chat o link?" (ropa, Pedidos ITC) | estudio/2026-12-29-duelo-blusa/ | Programado |
+| Mié 30-dic | 19:00 | Guía para guardar · verde | Carrusel (8) "Búscate en Google Maps" | estudio/2026-12-30-google-maps/ | Programado |
+
 ## Historias
 | Fecha | Promociona / tema | Archivo | Media id |
 |---|---|---|---|
@@ -86,7 +93,7 @@
 | Vie 18-dic 19:00 | Reel | ¿Se puede automatizar? Ep. 2: cambiar todos los precios con la tasa del día (tasa BCV cada mañana, precios en Bs, tienda online al día) | reels-dic-6/reel_auto2.mp4 + caption_auto2.txt | TASA ⚠️ Estilo viejo: se SUSTITUYE por la pieza de "Adiós al cuaderno" de ese día en cuanto estén los archivos (ver abajo). Solo sale si las piezas no llegan a tiempo. |
 | Sáb 19-dic 19:00 | Carrusel GUÁRDALO (9 placas) | 7 cosas que tu página web debe hacer por ti (ejemplos reales GPar, Tío Jaime, Encajas) | reels-dic-6/carrusel-web/ + caption_web.txt | WEB ⚠️ Estilo viejo: se SUSTITUYE por la pieza de "Adiós al cuaderno" de ese día en cuanto estén los archivos (ver abajo). Solo sale si las piezas no llegan a tiempo. |
 
-### Serie "Adiós al cuaderno" (manda desde el 18-dic; ver README)
+### Serie "Adiós al cuaderno" (RETIRADA el 27-dic por pedido de Jose; lo pendiente no sale)
 | Fecha | Hora | Tipo | Pieza | Archivo(s) | Estado |
 |---|---|---|---|---|---|
 | Vie 18-dic | 19:00 | Carrusel (8 placas) | Lanzamiento de la serie (hecho por Claude el 18-dic; la carpeta de Jose no llegó) | adios-al-cuaderno/2026-12-18-lanzamiento/ + caption.txt | PUBLICADO 18-dic 19:01 (media id 18216223846366467). El reel viejo Ep. 2 tasa quedó DESACTIVADO. |

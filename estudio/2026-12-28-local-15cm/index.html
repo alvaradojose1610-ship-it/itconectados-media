@@ -1,0 +1,58 @@
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:Bricolage;src:url(../fuentes/Bricolage.ttf);font-weight:200 800}body{margin:0;font-family:Bricolage}</style><b style="font-weight:800">.</b>
+<script type="importmap">{"imports":{"three":"../lib/three.module.js"}}</script>
+<script type="module">
+import {THREE,escena,pantalla,telefono,toldo,hamburguesa,moto,planta,taburete,box,cyl,ball,mat,at,group,ss,pop,clamp,loadImg,texto} from '../lib/maqueta.js';
+window.DUR=15;const W=1080,H=1920;
+window.ready=(async()=>{
+await document.fonts.load('800 80px Bricolage');
+const I={};await Promise.all(['b0','b1','b2','b3','c1','c2','p2','p5'].map(async n=>I[n]=await loadImg('pantallas/'+n+'.jpg')));
+const {R,S}=escena({fondo:'#ffb51f'});
+const F=pantalla(I,[{t:-1,img:'b0',tap:[160,826],tt:3.55},{t:3.7,img:'b1'},{t:4.35,img:'b2',modo:'funde',tap:[150,804],tt:4.95},{t:5.1,img:'b3',modo:'sube',tap:[195,806],tt:5.85},{t:6.0,img:'c1',tap:[161,562],tt:6.85},{t:7.0,img:'c2',modo:'sube'}]);
+const A=pantalla(I,[{t:-1,img:'p5',tap:[195,100],tt:9.45},{t:9.6,img:'p2',tap:[273,546],tt:11.0}]);
+const tel=telefono({frente:F.tex,atras:A.tex});const ph=tel.userData.h;
+const loc=new THREE.Group();S.add(loc);const P=[];const add=(o,x,y,z,t,d=.5)=>{at(o,x,y,z);loc.add(o);P.push([o,t,d]);return o};
+const base=cyl(5,5,.36,mat('#fff6e8',.85),96);add(base,0,.18,0,-.2,.5);
+const Y=.36;
+add(group(at(tel,0,ph/2,0)),0,Y,0,.1,.55);
+const lad=mat('#e8452c',.6);add(group(at(box(.42,ph+.1,.86,lad,.12),0,(ph+.1)/2,0)),-2.08,Y,0,.3,.5);add(group(at(box(.42,ph+.1,.86,lad,.12),0,(ph+.1)/2,0)),2.08,Y,0,.36,.5);
+add(box(4.9,.4,1.9,mat('#1b1d27',.6),.14),0,Y+ph+.28,0,.5,.45);
+const to=toldo(4.7);to.rotation.x=.42;add(to,0,Y+ph+.45,.72,.65,.5);const to2=toldo(4.7,8,'#1b1d27','#fff6e8');to2.rotation.x=.42;const tq=group(to2);tq.rotation.y=Math.PI;add(tq,0,Y+ph+.45,-.72,.7,.5);
+const bu=hamburguesa();const hb=add(group(bu),0,Y+ph+.48,0,.85,.6);bu.scale.setScalar(1.22);
+// frente
+add(planta(1.5),-3.1,Y,1.7,.95);add(planta(1.2),3.0,Y,-1.6,1.0);
+add(taburete(),3.0,Y,1.7,1.05);add(taburete(),3.75,Y,.7,1.12);
+const mesa=group(at(cyl(.75,.75,.12,mat('#fff',.5)),0,1.3,0),at(cyl(.08,.08,1.25,mat('#c9ccd6',.3,.5)),0,.65,0));const mini=hamburguesa();mini.scale.setScalar(.3);mini.position.set(-.1,1.36,0);mesa.add(mini);const vaso=cyl(.16,.12,.42,mat('#e8452c',.4));vaso.position.set(.38,1.57,.12);mesa.add(vaso);add(mesa,3.35,Y,2.35-.9,1.0);
+// atrás: la cocina
+const coc=group(at(box(1.7,1.25,1.1,mat('#dfe3ea',.35,.3),.1),0,.62,0),at(box(1.8,.1,1.2,mat('#1b1d27',.5),.04),0,1.3,0));for(const x of[-.4,.4]){const c=cyl(.27,.27,.13,mat('#6b3318',.8));c.position.set(x,1.42,0);coc.add(c)}const camp=cyl(.62,.95,.6,mat('#dfe3ea',.3,.4));camp.position.set(0,3.1,0);coc.add(camp);const tub=cyl(.2,.2,1.1,mat('#dfe3ea',.3,.4));tub.position.set(0,3.9,0);coc.add(tub);coc.rotation.y=Math.PI;add(coc,-3.35,Y,-1.7,1.05);
+const cam=group(at(cyl(.25,.4,.2,mat('#ffb51f',.3,.5)),0,.1,0));
+const m=moto();const mo=add(m,-4,Y,2.6,1.15,.55);m.rotation.y=-.35;
+const humo=[...Array(3)].map(()=>{const b=ball(.2,new THREE.MeshStandardMaterial({color:'#fff',transparent:true,opacity:.75,roughness:1}));b.castShadow=false;loc.add(b);return b});
+// bolsa del pedido
+const bolsa=group(at(box(.62,.85,.42,mat('#c98a4b',.9),.04),0,.42,0),at(box(.64,.16,.44,mat('#fff6e8',.9),.03),0,.78,0));loc.add(bolsa);
+const cm=new THREE.PerspectiveCamera(30,W/H,.1,200);
+// [t, azimut, elevación, distancia, altura del objetivo]
+const K=[[0,34,17,38,6.7],[1.7,24,14,36,6.65],[3.1,0,2.5,20.5,5.05],[7.35,-3,2.5,20,5.05],[8.9,-180,3,20.5,5.05],[11.35,-183,2.5,20,5.05],[12.9,-338,15,37,6.6],[15,-326,17,38,6.6]];
+const camara=t=>{let i=0;while(i<K.length-2&&t>K[i+1][0])i++;const a=K[i],b=K[i+1],k=(i==0||i==K.length-2)?clamp((t-a[0])/(b[0]-a[0])):ss(a[0],b[0],t),v=a.map((x,j)=>x+(b[j]-x)*k),az=v[1]*Math.PI/180,el=v[2]*Math.PI/180;
+ // en los cambios de lado la cámara se aleja un poco para rodear la maqueta
+ const ex=(i==3)?Math.sin(k*Math.PI)*11:0,d=v[3]+ex;cm.position.set(Math.sin(az)*Math.cos(el)*d,v[4]+Math.sin(el)*d,Math.cos(az)*Math.cos(el)*d);cm.lookAt(0,v[4],0)};
+const out=document.createElement('canvas');out.width=W;out.height=H;const x=out.getContext('2d');
+const cap=(t,a,b,l,o)=>{const k=Math.min(ss(a,a+.3,t),1-ss(b-.25,b,t));if(k<=0)return;x.save();x.globalAlpha=k;x.translate(0,(1-k)*36);texto(x,l,o);x.restore()};
+const rot=(t,a,b,l)=>{const k=Math.min(ss(a,a+.35,t),1-ss(b-.25,b,t));if(k<=0)return;x.save();x.globalAlpha=clamp(k*2);x.translate(W/2,250);x.scale(.8+.2*k,.8+.2*k);x.font='800 84px Bricolage';x.letterSpacing='-2px';const w=x.measureText(l).width+96;x.fillStyle='#1b1d27';x.beginPath();x.roundRect(-w/2,-74,w,148,40);x.fill();x.fillStyle='#fff';x.textAlign='center';x.fillText(l,0,28);x.restore();
+ x.save();x.globalAlpha=clamp(k*2)*.95;x.font='600 28px Bricolage';x.textAlign='center';x.fillStyle='#fff6e8';x.beginPath();x.roundRect(W/2-325,336,650,48,24);x.fill();x.fillStyle='#1b1d27';x.fillText('Pantallas reales del sistema · datos de ejemplo',W/2,369);x.restore()};
+window.frame=t=>{
+ for(const[o,a,d]of P)o.scale.setScalar(pop(a-.55,d,t)); // el cuadro 0 ya muestra el local armándose
+ hb.rotation.y=t*.7;F.draw(t);A.draw(t);
+ // moto: espera, recibe la bolsa y arranca
+ const g=clamp(t-12.15,0,9);const dx=g>0?-Math.pow(g,2.1)*3.1:0;m.rotation.y=Math.PI-.95+.75*ss(12.0,12.35,t);mo.position.set(-3.75+dx,Y-(clamp(g*1.5)*Y),2.5+clamp(g)*.7);m.position.y+=g>0?Math.abs(Math.sin(g*16))*.05:0;m.userData.ruedas.forEach(r=>r.rotation.z=-dx*2);
+ humo.forEach((b,i)=>{const u=(g*2.2-i*.35);const v=g>0&&u>0&&u<1.6;b.visible=v;if(v){b.position.set(mo.position.x+1.4+u*.5,.5+u*.5,3.5);b.scale.setScalar(.5+u*1.1);b.material.opacity=.7*(1-u/1.6)}});
+ const q=ss(11.25,12.1,t);bolsa.visible=t>11.2&&t<12.14;bolsa.position.set(-3.4+(.3)*q,1.7+Math.sin(q*Math.PI)*2.6+.9*q,-1.7+4.8*q);bolsa.rotation.y=q*6;
+ camara(t);R.render(S,cm);x.drawImage(R.domElement,0,0);
+ cap(t,-1,2.75,['Este local','mide 15 cm.'],{y:300,size:150,lh:.93});
+ rot(t,3.0,7.6,'Tu cliente pide solo');
+ rot(t,8.75,11.75,'A ti te llega así');
+ cap(t,12.5,15.4,['Tu negocio','en un link.'],{y:300,size:150,lh:.93});
+ x.globalAlpha=1;
+ if(t>12.8){const k=ss(12.8,13.2,t);x.globalAlpha=k;x.fillStyle='#1b1d27';x.beginPath();x.roundRect(W/2-255,1530,510,96,48);x.fill();x.font='700 46px Bricolage';x.fillStyle='#fff';x.textAlign='center';x.letterSpacing='-1px';x.fillText('itconectados.com',W/2,1594);x.globalAlpha=1}
+ return out};
+})();
+</script>

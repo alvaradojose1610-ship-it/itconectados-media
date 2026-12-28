@@ -1,0 +1,62 @@
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:Archivo;src:url(../fuentes/Archivo.ttf);font-weight:100 900;font-stretch:62% 125%}@font-face{font-family:Inter;src:url(../fuentes/Inter.ttf);font-weight:100 900}
+body{margin:0;width:1080px;height:1350px;overflow:hidden;position:relative;color:#10281c}canvas{position:absolute;inset:0}
+#n{position:absolute;left:72px;top:84px;width:104px;height:104px;border-radius:50% 50% 50% 8px;transform:rotate(-0deg);background:#ea3b2e;color:#fff;font:900 58px/104px Archivo;text-align:center}
+#h{position:absolute;left:72px;font:900 104px/.95 Archivo;font-stretch:88%;letter-spacing:-.025em}#p{position:absolute;left:72px;width:900px;font:500 41px/1.32 Inter;letter-spacing:-.01em}#p b{font-weight:750}
+#s{position:absolute;right:64px;bottom:64px;font:800 34px Archivo;background:#10281c;color:#fff;padding:20px 30px;border-radius:50px}#u{position:absolute;left:64px;bottom:78px;font:700 28px Archivo}</style>
+<div id="t"><div id="n"></div><div id="h"></div><div id="p"></div><div id="u">@itconectados</div><div id="s"></div></div>
+<script type="importmap">{"imports":{"three":"../lib/three.module.js"}}</script><script type="module">
+import {THREE,escena,box,cyl,ball,mat,at,group,sh,telefono,hamburguesa,toldo,planta,moto} from '../lib/maqueta.js';
+const W=1080,H=1350,PX=60,EL=42*Math.PI/180;window.DUR=8;
+const L=[
+['','Búscate en<br>Google Maps.','¿Sales tú o sale tu competencia? Aparecer es <b>gratis</b> y se hace en 6 pasos.','Desliza'],
+['1','Crea tu perfil','Entra a <b>business.google.com/add</b> con la cuenta de Google de tu negocio. No cuesta nada.',''],
+['2','Tu nombre real,<br>sin adornos','“Óptica Luz”, no “Óptica Luz los mejores precios”. Inflar el nombre va contra las reglas de Google.',''],
+['3','La categoría<br>más exacta','“Óptica” gana a “Tienda”. Eliges <b>1 principal</b> y puedes sumar hasta <b>9 secundarias</b>.',''],
+['4','Pin, horario<br>y teléfono','Pon el pin en tu puerta, no en la esquina. Y actualiza el horario en feriados.',''],
+['5','Verifícalo','Google elige el método: video, teléfono, SMS o correo. Si es video, muestra <b>la calle, el letrero y el local por dentro</b>.',''],
+['6','Pide reseñas','Manda tu link de reseñas a quien ya te compró. Sin regalos ni descuentos a cambio: Google no lo permite.',''],
+['','Hazlo antes<br>del lunes.','Guarda este mapa y ve marcando los 6 pasos.<br>¿Y tu página web? Esa la hacemos nosotros.','itconectados.com']];
+const {R,S,sun}=escena({W,H,fondo:'#a9e5bd'});S.environmentIntensity=.6;
+const cam=new THREE.OrthographicCamera(-9,9,H/PX/2,-H/PX/2,.1,200);
+const blanco=mat('#ffffff',.9),pal=['#ff7a59','#ffd166','#6aa9ff','#c9a5ff','#ffffff','#ff9ecb'];
+const X=k=>k*9,Z=k=>k%2?2:8.3;const T=34.99*Math.PI/180;
+const tira=(x1,z1,x2,z2,w,y,m)=>{const l=Math.hypot(x2-x1,z2-z1);const b=new THREE.Mesh(new THREE.BoxGeometry(l+w*.55,.06,w),m);b.position.set((x1+x2)/2,y,(z1+z2)/2);b.rotation.y=-Math.atan2(z2-z1,x2-x1);b.receiveShadow=true;S.add(b)};
+for(let k=-3;k<20;k++){const x=X(k),z=Z(k);tira(x,z,x+9,Z(k+1),2,.03,blanco);tira(x,z,x+(k%2?9:9),k%2?-4.3:14.6,2,.03,blanco);tira(x,z,x-9,k%2?-4.3:14.6,2,.03,blanco)}
+// ruta azul, continua de placa en placa
+const az=mat('#2458ff',.4);const ini=0,fin=15;for(let k=ini;k<fin;k++){const x1=k==ini?-1:X(k);if(k==0){tira(9,2,X(1),2,.5,.2,az)}if(k>=1)tira(X(k),Z(k),X(k+1),Z(k+1),.55,.1,az)}for(let k=1;k<=fin;k++){const c=cyl(.6,.6,.12,k%2?mat('#fff'):az);at(c,X(k),.16,Z(k));S.add(c);if(k%2){const d=cyl(.36,.36,.16,az);at(d,X(k),.2,Z(k));S.add(d)}}
+const pin=(c='#ea3b2e',s=1)=>{const g=new THREE.Group(),m=mat(c,.35);const cabeza=ball(1.1,m);cabeza.position.y=3;const cono=cyl(1.02,.04,2.2,m);cono.position.y=1.55;const o=ball(.48,mat('#fff',.4));o.position.set(0,3.25,.85);g.add(cabeza,cono,o);g.scale.setScalar(s);return g};
+const casa=(w,h,d,c,techo='#fff')=>{const g=group(at(box(w,h,d,mat(c,.7),.1),0,h/2,0),at(box(w+.18,.2,d+.18,mat(techo,.8),.06),0,h+.05,0));const v=mat('#24405a',.25);for(let i=0;i<Math.floor(h/1.1);i++)for(let j=0;j<2;j++){g.add(at(box(w*.26,.5,.06,v,.02),(j-.5)*w*.46,.75+i*1.1,d/2+.01));const s=box(.06,.5,d*.26,v,.02);g.add(at(s,w/2+.01,.75+i*1.1,(j-.5)*d*.46))}return g};
+const arbol=(s=1)=>{const g=group(at(cyl(.1,.13,.7,mat('#9a6a3f')),0,.35,0),at(ball(.62,mat('#2fa35f',.8)),0,1.1,0),at(ball(.42,mat('#41bb73',.8)),.2,1.6,.1));g.scale.setScalar(s);return g};
+const letrero=(txt,w,bg,fg)=>{const c=document.createElement('canvas');c.width=900;c.height=200;const x=c.getContext('2d');x.fillStyle=bg;x.fillRect(0,0,900,200);x.fillStyle=fg;x.font='900 128px Archivo';x.textAlign='center';x.textBaseline='middle';x.fillText(txt,450,108,850);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;const g=box(w,w*.24,.2,bg,.05);const f=new THREE.Mesh(new THREE.PlaneGeometry(w*.96,w*.214),new THREE.MeshBasicMaterial({map:t}));f.position.z=.106;g.add(f);return g};
+const tienda=(c,a,txt)=>{const g=new THREE.Group();g.add(at(box(5.2,3.4,3.6,mat(c,.75),.12),0,1.7,0),at(box(5.4,.25,3.8,mat('#fff',.8),.08),0,3.45,0));g.add(at(box(2.7,1.7,.1,mat('#24405a',.2),.05),-.9,1.35,1.8),at(box(1.05,2.1,.1,mat('#10281c',.4),.05),1.55,1.05,1.8));const t=toldo(4.9,8,a,'#ffffff');t.scale.set(1,1,.75);t.rotation.x=.4;g.add(at(t,0,2.75,1.75));if(txt)g.add(at(letrero(txt,4.4,'#10281c','#ffffff'),0,4.15,1.5));return g};
+const put=(o,x,z,s=1,ry=0)=>{o.scale.multiplyScalar(s);o.rotation.y+=ry;at(o,x,0,z);S.add(o);return o};
+window.ready=(async()=>{await Promise.all([document.fonts.load('900 60px Archivo'),document.fonts.load('500 40px Inter')]);
+// vecindario que cruza de una placa a otra
+let q=5;const rnd=()=>(q=(q*16807)%2147483647)/2147483647;
+for(let i=0;i<=8;i++){const cx=18*i;[[-3.6,2,1.7,2.4],[0,.2,1.9,3.3],[3.5,2.2,1.6,1.9],[.2,4.4,1.6,1.5]].forEach(([dx,z,w,h])=>put(casa(w,h*(.8+rnd()*.6),w,pal[Math.floor(rnd()*6)]),cx+dx,z,1,-.6));put(arbol(),cx-1.9,3.4);put(arbol(1.1),cx+2,3.6);put(arbol(.9),cx-2,1);}
+for(let i=0;i<8;i++){const c=9+18*i;[[-7.2,8.6],[7,8.9],[-5.7,10.4],[5.6,6.9]].forEach(([dx,z],j)=>{if(!(i==6&&j>3))put(arbol(1+rnd()*.3),c+dx,z)});}
+const C=i=>9+18*i;
+// 0: pines de la competencia
+[[-3.6,9.4,'#8f9aa3',.85],[3.9,9.6,'#8f9aa3',.8],[-1.9,6.4,'#8f9aa3',.7],[2.4,6.2,'#8f9aa3',.7]].forEach(([dx,z,c,s])=>put(pin(c),C(0)+dx,z,s));put(pin(),C(0),8.9,1.45);
+// 1: teléfono con el pin
+{const c=document.createElement('canvas');c.width=390;c.height=844;const x=c.getContext('2d');x.fillStyle='#e9f6ee';x.fillRect(0,0,390,844);x.strokeStyle='#fff';x.lineWidth=34;[[0,200,390,420],[0,560,390,330],[120,0,250,844]].forEach(l=>{x.beginPath();x.moveTo(l[0],l[1]);x.lineTo(l[2],l[3]);x.stroke()});x.fillStyle='#2458ff';x.beginPath();x.roundRect(40,690,310,86,43);x.fill();x.fillStyle='#fff';x.font='800 36px Archivo';x.textAlign='center';x.fillText('Agregar negocio',195,745);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;const p=telefono({w:3.4,frente:t});p.rotation.x=-1.02;const g=group(p);p.position.y=1.0;put(g,C(1),9.1,1,.28);const k=pin();k.position.set(.1,1.75,-1.0);k.scale.setScalar(.85);g.add(k)}
+// 2: óptica con nombre real
+{const t=tienda('#ffd166','#2458ff','ÓPTICA LUZ');put(t,C(2),8.7,1.12,-.42);put(pin(),C(2)+4.9,9.2,.8)}
+// 3: categorías
+{const a=mat('#10281c',.3);const l=new THREE.Group();for(const x of[-1.15,1.15]){const r=sh(new THREE.Mesh(new THREE.TorusGeometry(.95,.19,18,44),a));l.add(at(r,x,0,0));const v=sh(new THREE.Mesh(new THREE.CircleGeometry(.9,40),new THREE.MeshStandardMaterial({color:'#9fd4ff',transparent:true,opacity:.6,roughness:.1})));l.add(at(v,x,0,0))}l.add(at(box(.5,.18,.18,a,.05),0,.25,0));for(const x of[-2.1,2.1])l.add(at(box(.16,.16,2.2,a,.05),x,.2,-1.05));const ped=c=>group(at(cyl(1.75,1.85,.7,mat(c,.7),48),0,.35,0));
+const p1=ped('#ffd166');p1.scale.x=1.5;p1.scale.z=1.2;put(p1,C(3),9.4,1.1);l.scale.setScalar(1.25);l.rotation.y=-.35;at(l,C(3),2.25,9.5);S.add(l);
+const h=hamburguesa();h.scale.setScalar(.72);const p2=ped('#ff9ecb');put(p2,C(3)-5.2,8.2,.62);at(h,C(3)-5.2,.45,8.2);S.add(h);
+const p3=ped('#c9a5ff');put(p3,C(3)+5.2,8.2,.62);const u=new THREE.Group();u.add(at(cyl(.22,.22,1.7,mat('#7c8794',.3,.4)),0,0,0),at(cyl(.52,.52,.4,mat('#7c8794',.3,.4),6),0,1,0));u.rotation.z=.45;at(u,C(3)+5.2,1.55,8.2);S.add(u)}
+// 4: pin en la puerta + reloj
+{put(tienda('#ffffff','#ea3b2e'),C(4)-1.3,8.2,1,-.42);put(pin(),C(4)+.9,11.0,.95);const r=group(at((()=>{const c=cyl(1.35,1.35,.35,mat('#2458ff',.4),48);c.rotation.x=Math.PI/2;return c})(),0,0,0),at((()=>{const c=cyl(1.12,1.12,.37,mat('#fff',.6),48);c.rotation.x=Math.PI/2;return c})(),0,0,.02),at(box(.12,.8,.08,mat('#10281c'),.03),0,.35,.25),at((()=>{const b=box(.6,.12,.08,mat('#10281c'),.03);return b})(),.26,0,.25));r.rotation.y=-.35;at(r,C(4)+4.9,1.5,8.6);S.add(r)}
+// 5: teléfono grabando el local
+{put(tienda('#6aa9ff','#ffd166','TU LOCAL'),C(5)+1.9,7.4,.95,-.42);const c=document.createElement('canvas');c.width=390;c.height=844;const x=c.getContext('2d');x.fillStyle='#6aa9ff';x.fillRect(0,0,390,844);x.fillStyle='#a9e5bd';x.fillRect(0,560,390,284);x.fillStyle='#fff';x.fillRect(50,300,290,270);x.fillStyle='#10281c';x.fillRect(70,250,250,64);x.fillStyle='#fff';x.font='900 40px Archivo';x.textAlign='center';x.fillText('TU LOCAL',195,297);x.fillStyle='#24405a';x.fillRect(75,390,130,110);x.fillStyle='#10281c';x.fillRect(235,400,75,170);for(let i=0;i<8;i++){x.fillStyle=i%2?'#fff':'#ffd166';x.fillRect(50+i*36.25,330,36.25,46)}x.fillStyle='rgba(16,40,28,.85)';x.beginPath();x.roundRect(125,60,140,54,27);x.fill();x.fillStyle='#ea3b2e';x.beginPath();x.arc(155,87,11,0,7);x.fill();x.fillStyle='#fff';x.font='700 28px Archivo';x.fillText('0:30',212,97);x.lineWidth=9;x.strokeStyle='#fff';x.beginPath();x.arc(195,745,48,0,7);x.stroke();x.fillStyle='#ea3b2e';x.beginPath();x.arc(195,745,34,0,7);x.fill();const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;const p=telefono({w:2.5,frente:t});const g=group(p);p.position.y=2.75;p.rotation.x=-.25;put(g,C(5)-4,10.4,1,.3)}
+// 6: estrellas
+{const s=new THREE.Shape();for(let i=0;i<10;i++){const a=i/10*6.2832+Math.PI/2,r=i%2?.62:1.3;s[i?'lineTo':'moveTo'](Math.cos(a)*r,Math.sin(a)*r)}s.closePath();const ge=new THREE.ExtrudeGeometry(s,{depth:.4,bevelEnabled:true,bevelSize:.14,bevelThickness:.14,bevelSegments:5});[-5.3,-2.7,0,2.7,5.3].forEach((x,i)=>{const e=sh(new THREE.Mesh(ge,mat('#ffc21f',.35)));e.rotation.y=-.3;e.scale.setScalar(1.06);at(e,C(6)+x,1.35+[.0,.5,1.0,.5,0][i],8.8);S.add(e)})}
+// 7: tu negocio en el mapa
+{put(tienda('#ff7a59','#10281c','TU NEGOCIO'),C(7)-.6,8.2,1.15,-.42);put(pin(),C(7)+3.9,9.8,1.5);put(moto('#2458ff'),C(7)-4.6,11.6,.9,.3)}
+})();
+window.frame=t=>{const i=Math.min(7,Math.floor(t));const cx=9+18*i;const D=60;const off=(H/2-765)/PX; // z=0 cae en y=765
+cam.position.set(cx,Math.sin(EL)*D,Math.cos(EL)*D);cam.lookAt(cx,0,0);cam.top=H/PX/2-off;cam.bottom=-H/PX/2-off;cam.updateProjectionMatrix();sun.position.set(cx-9,20,16);sun.target.position.set(cx,0,6);sun.target.updateMatrixWorld();
+R.render(S,cam);document.body.prepend(R.domElement);const [n,h,p,s]=L[i];const $=q=>document.getElementById(q);$('n').textContent=n;$('n').style.display=n?'block':'none';$('h').innerHTML=h;$('p').innerHTML=p;$('h').style.top=n?'212px':'92px';$('h').style.fontSize=n?'92px':'132px';$('p').style.top=(n?212:92)+$('h').offsetHeight+26+'px';$('s').textContent=s;$('s').style.display=s?'block':'none'};
+</script>
