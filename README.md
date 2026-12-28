@@ -37,7 +37,7 @@ Pedido de Jose (27-dic-2026): *"todo es lo mismo, son cuadernos, solamente cambi
 ### Banco de ideas (tachar al usar, agregar las que salgan de la revisión semanal)
 - Juego: "Pausa cuando el inventario cuadre" (números girando sobre un estante 3D).
 - Maqueta 3D de óptica: unos lentes gigantes que al girar enfocan la pantalla de Óptica 2.0.
-- Año nuevo (31-dic): un 2027 armado con objetos de 27 negocios distintos.
+- ~~Año nuevo (31-dic): un 2027 armado con objetos de 27 negocios distintos.~~ Usada: `estudio/2026-12-31-2027-negocios`. Sus 27 objetos (`objetos.js`) sirven como piezas sueltas para otras escenas.
 - Producto en primer plano: uñas (fotos de Glam Nails) y la agenda que se llena al ritmo de la música.
 - Proyecto real: Tío Jaime, el mismo mueble cambiando de color en la tienda online.
 - Duelo de cobranza: 9 mensajes incómodos vs. un recordatorio (academias).
