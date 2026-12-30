@@ -37,13 +37,14 @@
 | 27-dic | Carrusel (8) | Adiós al cuaderno: la ferretería, inventario de fin de año | adios-al-cuaderno/2026-12-27-ferreteria/ | (pregunta: ¿qué es lo que nunca te cuadra cuando haces inventario?) | https://www.instagram.com/p/DheD9a6DvP0/ |
 | 28-dic | Reel | Cada post, un mundo distinto: maqueta 3D "Este local mide 15 cm" (hamburguesería, Pedidos ITC) | estudio/2026-12-28-local-15cm/ | (pregunta: ¿qué negocio te gustaría ver en miniatura en el próximo?) | https://www.instagram.com/reel/DhgovfbAfxj/ |
 | 29-dic | Reel | Cada post, un mundo distinto: duelo "Vender esta blusa: ¿chat o link?" (ropa, Pedidos ITC) | estudio/2026-12-29-duelo-blusa/ | (pregunta: ¿cuál es la pregunta que más te repiten en el día?) | https://www.instagram.com/reel/DhjNiCJKScP/ |
+| 30-dic | Carrusel (8) | Cada post, un mundo distinto: guía "Búscate en Google Maps" (6 pasos para aparecer gratis) | estudio/2026-12-30-google-maps/ | (pregunta: ¿en cuál paso te quedaste trancado?) | https://www.instagram.com/p/DhlyXBkCP5P/ |
 
 ### Línea "Cada post, un mundo distinto" (manda desde el 28-dic; ver README)
 | Fecha | Hora | Formato · color | Pieza | Archivo(s) | Estado |
 |---|---|---|---|---|---|
 | Lun 28-dic | 19:00 | Maqueta 3D · amarillo | Reel "Este local mide 15 cm" (hamburguesería, Pedidos ITC) | estudio/2026-12-28-local-15cm/ | PUBLICADO 28-dic 19:02 (media id 18113928868946181, https://www.instagram.com/reel/DhgovfbAfxj/). Sustituye al reel Ep. 3 caja de la óptica, que NO sale. |
 | Mar 29-dic | 19:00 | Duelo · rojo y lila | Reel "Vender esta blusa: ¿chat o link?" (ropa, Pedidos ITC) | estudio/2026-12-29-duelo-blusa/ | PUBLICADO 29-dic 19:02 (media id 18139971187665287, https://www.instagram.com/reel/DhjNiCJKScP/). |
-| Mié 30-dic | 19:00 | Guía para guardar · verde | Carrusel (8) "Búscate en Google Maps" | estudio/2026-12-30-google-maps/ | Programado |
+| Mié 30-dic | 19:00 | Guía para guardar · verde | Carrusel (8) "Búscate en Google Maps" | estudio/2026-12-30-google-maps/ | PUBLICADO 30-dic 19:02 (media id 18392808205233074, https://www.instagram.com/p/DhlyXBkCP5P/). |
 | Jue 31-dic | 19:00 | Juego en 3D · azul eléctrico | Reel (14 s) "27 negocios: busca el tuyo", un 2027 armado con 27 rubros numerados (varios rubros, Pedidos ITC) | estudio/2026-12-31-2027-negocios/ | Programado |
 | Vie 1-ene | 19:00 | Guía para guardar · rosado | Carrusel (10) "Las fechas de 2027 para tu negocio": calendario 3D mes a mes, 14 feriados nacionales y 5 fechas de venta (Pedidos ITC, tienda de ropa) | estudio/2027-01-01-calendario/ | Programado |
 | Sáb 2-ene | 19:00 | Producto en primer plano · verde azulado | Reel (12 s) "¿Tu óptica ve borroso?": lentes gigantes que enfocan las pantallas de Óptica 2.0 | estudio/2027-01-02-lentes-optica/ | Programado |
