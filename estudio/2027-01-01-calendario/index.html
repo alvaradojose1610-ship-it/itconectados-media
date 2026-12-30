@@ -1,0 +1,67 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:Fredoka;src:url(../fuentes/Fredoka.woff2);font-weight:300 700}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1350px;overflow:hidden;font-family:Fredoka;color:#3a1030;position:relative}
+canvas{position:absolute;inset:0;width:1080px;height:1350px}#u{position:absolute;inset:0}
+h1{position:absolute;left:70px;right:70px;top:62px;font-weight:700;font-size:172px;line-height:.92;letter-spacing:-4px}
+h1.p{font-size:124px;text-align:center}.s{position:absolute;left:78px;right:70px;top:240px;font-size:44px;font-weight:500;line-height:1.15}
+.s.c{text-align:center;left:70px}
+.et{position:absolute;transform:translate(-50%,-100%);background:#3a1030;color:#fff;font-weight:600;font-size:33px;line-height:1.05;padding:13px 24px 15px;border-radius:26px;white-space:nowrap;text-align:center}
+.et i{position:absolute;left:50%;bottom:-11px;width:24px;height:24px;margin-left:-12px;background:#3a1030;transform:rotate(45deg);border-radius:4px}
+.et.ab{transform:translate(-50%,14px)}.et.ab i{bottom:auto;top:-9px}.et b{font-weight:600;color:#ffd93b}
+.t{position:absolute;left:60px;right:60px;bottom:62px;background:#fff;border-radius:44px;padding:30px 42px 34px;font-size:41px;font-weight:500;line-height:1.18}
+.t b{display:block;font-size:30px;font-weight:600;opacity:.62;margin-bottom:4px}
+.d{position:absolute;right:62px;bottom:60px;background:#3a1030;color:#fff;font-size:38px;font-weight:600;padding:18px 36px 20px;border-radius:50px}.arr{position:absolute;left:66px;bottom:80px;font-size:34px;font-weight:600}
+.y{position:absolute;left:50px;right:50px;top:232px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px 18px}
+.m{background:#fff;border-radius:26px;padding:12px 16px 12px}.m h3{font-size:30px;font-weight:600;line-height:1.1;margin-bottom:4px}
+.g{display:grid;grid-template-columns:repeat(7,1fr);font-size:20px;font-weight:500;text-align:center;row-gap:0}.g span{height:28px;line-height:28px;border-radius:16px;font-family:Fredoka}
+.g .w{opacity:.45;font-size:16px;height:20px;line-height:20px}.f{background:#ff3d77;color:#fff;font-weight:700}.v{background:#ffd93b;font-weight:700}
+.l{position:absolute;left:60px;right:60px;bottom:44px;display:flex;justify-content:center;gap:44px;font-size:30px;font-weight:600}.l span:before{content:"";display:inline-block;width:28px;height:28px;border-radius:14px;margin-right:12px;vertical-align:-4px;background:var(--c)}
+</style><div id="u"></div>
+<script type="importmap">{"imports":{"three":"../lib/three.module.js"}}</script>
+<script type="module">
+import {THREE,escena,telefono,mat,box,cyl,ball,at,group,loadImg,sh} from '../lib/maqueta.js';
+import {OBJ} from '../2026-12-31-2027-negocios/objetos.js';
+const O=n=>OBJ.find(o=>o[0]==n)[1](),W=1080,H=1350,N='#3a1030',U=document.getElementById('u');
+const regalo=(c,l)=>{const g=group(at(box(1.5,1.1,1.5,mat(c,.5),.08),0,.55,0),at(box(1.62,.3,1.62,mat(c,.45),.08),0,1.2,0),at(box(.3,1.38,1.66,mat(l,.4),.04),0,.68,0),at(box(1.66,1.38,.3,mat(l,.4),.04),0,.68,0));for(const s of[-1,1]){const t=sh(new THREE.Mesh(new THREE.TorusGeometry(.3,.1,14,32),mat(l,.4)));t.position.set(s*.3,1.62,0);t.rotation.set(0,.5*s,s*.5);t.scale.y=.75;g.add(t)}g.add(at(ball(.14,l),0,1.45,0));return g};
+const corazon=()=>{const s=new THREE.Shape();s.moveTo(0,-.9);s.bezierCurveTo(-1.5,.15,-1.05,1.15,-.45,1.1);s.bezierCurveTo(-.15,1.08,0,.85,0,.65);s.bezierCurveTo(0,.85,.15,1.08,.45,1.1);s.bezierCurveTo(1.05,1.15,1.5,.15,0,-.9);const m=sh(new THREE.Mesh(new THREE.ExtrudeGeometry(s,{depth:.35,bevelEnabled:true,bevelSize:.12,bevelThickness:.14,bevelSegments:6,curveSegments:32}),mat('#ff2f5e',.3)));m.position.set(0,1.02,-.17);return group(m)};
+const bandera=()=>{const g=group(at(cyl(.07,.07,2.3,mat('#fff',.4)),-.75,1.15,0),at(ball(.13,mat('#ffc21a',.3)),-.75,2.34,0));['#ffcf1f','#1f4fd8','#e4263a'].forEach((c,i)=>{const q=new THREE.PlaneGeometry(1.55,.36,24,1),p=q.attributes.position;for(let k=0;k<p.count;k++)p.setZ(k,Math.sin((p.getX(k)+.78)*3.4)*.13);q.computeVertexNormals();g.add(at(sh(new THREE.Mesh(q,new THREE.MeshStandardMaterial({color:c,side:2,roughness:.7}))),.06,2.05-i*.36,0))});return g};
+const antifaz=()=>{const s=new THREE.Shape();s.moveTo(0,.38);s.bezierCurveTo(.5,.7,1,.75,1.3,1);s.bezierCurveTo(1.3,.1,.95,-.45,.5,-.4);s.bezierCurveTo(.2,-.36,.15,-.1,0,-.1);s.bezierCurveTo(-.15,-.1,-.2,-.36,-.5,-.4);s.bezierCurveTo(-.95,-.45,-1.3,.1,-1.3,1);s.bezierCurveTo(-1,.75,-.5,.7,0,.38);for(const q of[-1,1]){const h=new THREE.Path();h.absellipse(q*.52,.12,.25,.17,0,7,false,q*.3);s.holes.push(h)}const m=sh(new THREE.Mesh(new THREE.ExtrudeGeometry(s,{depth:.14,bevelEnabled:true,bevelSize:.05,bevelThickness:.06,bevelSegments:4,curveSegments:32}),mat('#7b3ff2',.35)));m.position.y=.75;m.rotation.x=-.12;const g=group(m);[['#ffc21a',-.32],['#19c2c9',0],['#ff5fa2',.32]].forEach(([c,x])=>{const p=ball(.2,mat(c,.6));p.scale.set(.75,2.3,.4);p.rotation.z=-x*1.3;g.add(at(p,x,1.6,-.02))});return g};
+const bolsa=()=>{const g=group(at(box(1.5,1.6,.8,mat('#1b1d27',.5),.06),0,.8,0));for(const z of[-.25,.25]){const t=sh(new THREE.Mesh(new THREE.TorusGeometry(.34,.05,12,30,Math.PI),mat('#fff',.5)));g.add(at(t,0,1.58,z))}const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');x.fillStyle='#ffd93b';x.font='700 200px Fredoka';x.textAlign='center';x.fillText('%',128,200);const T=new THREE.CanvasTexture(c);T.colorSpace=THREE.SRGBColorSpace;g.add(at(new THREE.Mesh(new THREE.PlaneGeometry(1.1,1.1),new THREE.MeshBasicMaterial({map:T,transparent:true})),0,.78,.415));return g};
+const arbol=()=>{const g=group(at(cyl(.18,.2,.4,mat('#8a5a34')),0,.2,0));[[.95,.95,.35],[.76,.85,.85],[.54,.75,1.35]].forEach(([r,h,y])=>g.add(at(sh(new THREE.Mesh(new THREE.ConeGeometry(r,h,36),mat('#1f9d57',.6))),0,y+h/2,0)));for(let i=0;i<11;i++){const a=i*2.4,y=.5+i*.13,r=.86-i*.055;g.add(at(ball(.1,mat(['#ffd93b','#ff3d77','#fff'][i%3],.3)),Math.cos(a)*r,y,Math.sin(a)*r))}g.add(at(ball(.17,mat('#ffd93b',.3)),0,2.15,0));return g};
+// dow: día de la semana del 1 (0 = lunes)
+const P=[
+{bg:'#ff7fb0',m:'',dow:4,n:31,cam:[0,1.2,-1.6,33,44,-13],h:'<h1 class="p" style="font-size:112px">Las fechas de 2027 para tu negocio</h1>',libre:[[1,O('Agencia de viajes'),'#19c2c9'],[5,O('Tienda de ropa'),'#7b3ff2'],[8,regalo('#ffc21a','#ff2f5e'),'#fff'],[10,O('Heladería'),'#19c2c9'],[13,antifaz(),'#ffd93b'],[16,O('Floristería'),'#ffd93b'],[18,corazon(),'#fff'],[21,bandera(),'#7b3ff2'],[23,O('Academia de fútbol'),'#ff7a1a'],[27,bolsa(),'#19c2c9'],[29,arbol(),'#ffd93b'],[31,O('Juguetería'),'#fff']],pie:'<div class="d" style="right:auto;left:60px;font-size:36px">Feriados y ventas en Venezuela</div><div class="d">Guárdalo</div>'},
+{bg:'#ffd23b',m:'Febrero',dow:0,n:28,s:'Carnaval cae temprano este año.',f:[[8,antifaz(),'#7b3ff2','<b>Lun 8 y mar 9</b><br>Carnaval',.5],[9,O('Heladería'),'#7b3ff2'],[14,corazon(),'#fff','<b>Dom 14</b> · Enamorados',-1.2]],t:'Publica tu horario de Carnaval antes del viernes 5. Es lo primero que te van a preguntar.'},
+{bg:'#7fdcf2',m:'Marzo',dow:0,n:31,s:'Semana Santa, del 21 al 28.',f:[[25,O('Agencia de viajes'),'#ff7a1a','<b>Jue 25 y vie 26</b><br>Feriados',.5],[26,O('Fotografía'),'#ff7a1a']],t:'Unos se van de viaje y otros se quedan comprando. Decide ya qué días despachas.'},
+{bg:'#ffb3a0',m:'Mayo',dow:5,n:31,s:'El mes de mamá.',f:[[1,O('Ferretería'),'#fff','<b>Sáb 1</b> · Trabajador',-1.75,0,1.1],[9,O('Floristería'),'#ff3d77','<b>Dom 9</b><br>Día de la Madre',-.3,1]],t:'Ten los combos y los apartados listos desde el lunes 26 de abril, no la víspera.'},
+{bg:'#b9e35a',m:'Junio',dow:1,n:30,s:'Papá también cuenta.',f:[[20,regalo('#1f4fd8','#ffd93b'),'#fff','<b>Dom 20</b><br>Día del Padre',-.8],[24,O('Mueblería'),'#ff7a1a','<b>Jue 24</b> · Feriado']],t:'Arma una lista corta de regalos por precio. Que se pueda mandar por WhatsApp.'},
+{bg:'#c9a6ff',m:'Julio',dow:3,n:31,s:'Dos feriados y el Día del Niño.',f:[[5,bandera(),'#fff','<b>Lun 5</b> · Feriado',.9],[18,O('Juguetería'),'#ffd93b','<b>Dom 18</b><br>Día del Niño',-.8],[24,O('Academia de fútbol'),'#fff','<b>Sáb 24</b> · Feriado',0,1]],t:'¿Academia, juguetes o meriendas? Este mes es tuyo. Anúncialo desde el 5.'},
+{bg:'#ff8a3c',m:'Noviembre',dow:0,n:30,s:'El de los descuentos.',f:[[26,bolsa(),'#ffd93b','<b>Vie 26</b> · Black Friday']],t:'Cuenta tu inventario antes de poner el descuento. Vender lo que no hay sale más caro.'},
+{bg:'#7be0b8',m:'Diciembre',dow:2,n:31,s:'Tres feriados, dos seguidos.',f:[[24,arbol(),'#ff3d77','<b>Vie 24 y sáb 25</b><br>Navidad',.4],[25,regalo('#ffc21a','#ff2f5e'),'#ff3d77'],[31,O('Licorería'),'#fff','<b>Vie 31</b> · Fin de año',-.2,1]],t:'Pide la mercancía en octubre y deja escrito quién abre cada día.'},
+{bg:'#ffe9f1',anio:1},
+{bg:'#ff7fb0',fin:1}];
+window.DUR=P.length;
+window.ready=(async()=>{await document.fonts.load('700 80px Fredoka');await document.fonts.load('500 80px Fredoka');
+const {R,S,sun,piso}=escena({W,H,fondo:'#fff',sombra:34});document.body.prepend(R.domElement);sun.position.set(-9,20,9);sun.shadow.mapSize.set(4096,4096);
+const cara=(n,s,c)=>{const k=document.createElement('canvas');k.width=k.height=256;const x=k.getContext('2d');x.fillStyle=c;x.font=`700 ${s}px Fredoka`;x.textAlign='center';x.textBaseline='middle';x.fillText(n,128,136);const T=new THREE.CanvasTexture(k);T.colorSpace=THREE.SRGBColorSpace;T.anisotropy=8;return new THREE.MeshBasicMaterial({map:T,transparent:true,toneMapped:false})};
+const E=2.36,cm=new THREE.PerspectiveCamera(28,W/H,.1,200),v=new THREE.Vector3();
+P.forEach((p,i)=>{const g=p.g=new THREE.Group();g.visible=false;S.add(g);p.et=[];
+ if(p.n){const filas=Math.ceil((p.dow+p.n)/7),F=new Map((p.f||p.libre).map(f=>[f[0],f]));
+  for(let d=1;d<=p.n;d++){const c=(p.dow+d-1)%7,r=Math.floor((p.dow+d-1)/7),X=(c-3)*E,Z=(r-(filas-1)/2)*E,f=F.get(d),h=f?.95:.42,col=f?f[2]:'#fff8f0';
+   g.add(at(box(2.16,h,2.16,mat(col,.7),.18),X,h/2,Z));
+   if(f){const osc=['#fff','#ffd93b'].includes(col);const q=new THREE.Mesh(new THREE.PlaneGeometry(1.05,1.05),cara(d,190,osc?N:'#fff'));g.add(at(q,X,h/2-.02,Z+1.09));const o=group(f[1]);o.rotation.y=.12;o.scale.setScalar(p.libre?1.02:p.m=='Febrero'?1.08:1.38);g.add(at(o,X,h,Z-.1));if(f[3])p.et.push({x:X+E*(f[4]||0),y:f[5]?.3:h+(f[6]||3.1),z:Z+(f[5]?1.5:0),h:f[3],ab:f[5]})}
+   else{const q=new THREE.Mesh(new THREE.PlaneGeometry(1.5,1.5),cara(d,150,c==6?'#ff3d77':N));q.rotation.x=-Math.PI/2;g.add(at(q,X,h+.012,Z))}}}});
+const im=await loadImg('pantallas/tienda.jpg');const tx=new THREE.Texture(im);tx.colorSpace=THREE.SRGBColorSpace;tx.anisotropy=8;tx.needsUpdate=true;
+{const g=P.at(-1).g,T=telefono({w:5.1,frente:tx,d:.6});T.rotation.set(-.1,-.28,0);g.add(at(T,2.5,5,-1));g.add(at(box(6.4,.5,3.4,mat('#fff',.7),.2),2.3,.25,-.6));
+ const pon=(o,x,z,s,r=0)=>{o=group(o);o.scale.setScalar(s);o.rotation.y=r;g.add(at(o,x,0,z))};pon(antifaz(),-4.6,1.6,1.25,.25);pon(regalo('#ffc21a','#ff2f5e'),-2.1,3,1.2,.4);pon(O('Floristería'),-3.7,-2.6,1.6,.2);pon(corazon(),1,3.9,.95,.1);pon(bolsa(),4.1,3.5,1.1,-.3)}
+const MES='Enero Febrero Marzo Abril Mayo Junio Julio Agosto Septiembre Octubre Noviembre Diciembre'.split(' '),FE={1:[1],2:[8,9],3:[25,26],4:[19],5:[1],6:[24],7:[5,24],10:[12],12:[24,25,31]},VE={2:[14],5:[9],6:[20],7:[18],11:[26]};
+window.frame=t=>{const i=Math.min(P.length-1,Math.floor(t+.001)),p=P[i];P.forEach(q=>q.g.visible=q==p);S.background.set(p.bg);
+ let [x,y,z,d,el,az]=p.cam||(p.fin?[0,4.1,0,37,11,0]:[0,.6,.2,p.n+p.dow>35?48:46.5,56,-7]);el*=Math.PI/180;az*=Math.PI/180;cm.position.set(x+Math.sin(az)*Math.cos(el)*d,y+Math.sin(el)*d,z+Math.cos(az)*Math.cos(el)*d);cm.lookAt(x,y,z);
+ cm.setViewOffset(W,H,0,p.cam?-125:p.fin?-175:-35,W,H);cm.updateMatrixWorld();R.render(S,cm);
+ let h=p.h||'';if(p.m)h=`<h1>${p.m}</h1><div class="s">${p.s}</div><div class="t"><b>Prepárate</b>${p.t}</div>`;h+=p.pie||'';
+ for(const e of p.et){v.set(e.x,e.y,e.z).project(cm);h+=`<div class="et ${e.ab?'ab':''}" style="left:${Math.min(880,Math.max(200,(v.x+1)*540))}px;top:${(1-v.y)*675}px">${e.h}</div>`}
+ if(p.anio){h='<h1 class="p" style="top:44px;font-size:104px">2027 en una sola hoja</h1><div class="s c" style="top:168px;font-size:38px">14 feriados nacionales y 5 fechas para vender</div><div class="y">'+MES.map((m,k)=>{const a=(new Date(2027,k,1).getDay()+6)%7,n=new Date(2027,k+1,0).getDate();return `<div class="m"><h3>${m}</h3><div class="g">${'LMMJVSD'.split('').map(c=>`<span class="w">${c}</span>`).join('')}${'<span></span>'.repeat(a)}${[...Array(n)].map((_,d)=>`<span class="${FE[k+1]?.includes(d+1)?'f':VE[k+1]?.includes(d+1)?'v':''}">${d+1}</span>`).join('')}</div></div>`}).join('')+'</div><div class="l"><span style="--c:#ff3d77">Feriado</span><span style="--c:#ffd93b">Fecha de venta</span></div>'}
+ if(p.fin)h='<h1 class="p" style="font-size:134px">Tú cierras.<br>Tu catálogo no.</h1><div class="s" style="top:480px;width:400px;font-size:40px;left:66px">El cliente deja su pedido listo y tú lo preparas al abrir.</div><div class="t" style="padding:24px 40px 28px;text-align:center;font-size:36px">Pedidos ITC · itconectados.com<b style="margin:4px 0 0;font-size:27px">Pantalla real con datos de ejemplo</b></div>';
+ U.innerHTML=h};
+})();
+</script>

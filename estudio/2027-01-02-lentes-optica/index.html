@@ -1,0 +1,65 @@
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:Outfit;src:url(../fuentes/Outfit.woff2);font-weight:100 900}body{margin:0;font-family:Outfit}</style><b style="font-weight:800">.</b>
+<script type="importmap">{"imports":{"three":"../lib/three.module.js"}}</script>
+<script type="module">
+import {THREE,escena,telefono,mat,box,cyl,ball,at,group,ss,clamp,loadImg,sh} from '../lib/maqueta.js';
+window.DUR=12;const W=1080,H=1920,PORTADA=new URLSearchParams(location.search).has('portada'),FONDO='#12b3ab',OSC='#08302f';
+window.ready=(async()=>{await document.fonts.load('800 80px Outfit');await document.fonts.load('600 80px Outfit');
+const {R,S,sun}=escena({fondo:FONDO,sombra:26});sun.position.set(-7,16,14);sun.shadow.mapSize.set(4096,4096);
+const T={};const aniso=R.capabilities.getMaxAnisotropy();
+for(const n of['inicio','pacientes','monturas']){const im=await loadImg('pantallas/'+n+'.jpg');const mk=(w,b)=>{const c=document.createElement('canvas');c.width=w;c.height=Math.round(w*844/390);const x=c.getContext('2d');if(b){x.fillStyle='#f4f5f8';x.fillRect(0,0,w,c.height);x.filter=`blur(${b}px)`}x.drawImage(im,0,0,c.width,c.height);const t=new THREE.CanvasTexture(c);t.anisotropy=aniso;return t};T[n]=[mk(1560,0),mk(390,7.5)]}
+// Teléfono: pantalla con dos texturas (nítida y borrosa) y mezcla entre capturas
+const PW=3.6,sw=PW-.24,shh=sw*844/390,CY=shh/2+.75,ZS=.216;
+const U={A:{value:null},Ab:{value:null},B:{value:null},Bb:{value:null},mz:{value:0},foco:{value:0}};
+const tel=telefono({w:PW,frente:T.inicio[0],d:.42});const cara=tel.children.at(-1);
+cara.material=new THREE.ShaderMaterial({uniforms:U,vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'varying vec2 u;uniform sampler2D A,Ab,B,Bb;uniform float mz,foco;void main(){vec3 n=mix(texture2D(A,u).rgb,texture2D(B,u).rgb,mz),b=mix(texture2D(Ab,u).rgb,texture2D(Bb,u).rgb,mz);gl_FragColor=vec4(mix(b,n,foco),1.);}'});
+const cuerpo=group(tel);at(cuerpo,0,CY,0);S.add(cuerpo);S.add(at(box(2.5,.62,2.1,mat('#fff',.6),.22),0,.31,0));
+// Lentes: aro de acetato, puente, patillas que se abren y cristal que enfoca lo que hay detrás
+const LX=1.24,rojo=mat('#ff5a36',.22,.05);const aro=(k,s=new THREE.Shape(),P=0)=>{const N=64;for(let i=0;i<=N;i++){const a=i/N*Math.PI*2,c=Math.cos(a),q=Math.sin(a),e=2/2.7;const x=Math.sign(c)*Math.abs(c)**e*k*1.04,y=Math.sign(q)*Math.abs(q)**e*k*.9*(q<0?1.03:1);i?s.lineTo(x,y):s.moveTo(x,y)}return s};
+const gaf=new THREE.Group(),lentes=[],pat=[];
+for(const s of[-1,1]){const f=aro(1.14);f.holes.push(aro(.92,new THREE.Path()));const m=sh(new THREE.Mesh(new THREE.ExtrudeGeometry(f,{depth:.16,bevelEnabled:true,bevelSize:.045,bevelThickness:.06,bevelSegments:5}),rojo));at(m,s*LX,0,-.08);gaf.add(m);
+ const u={...U,cam:{value:new THREE.Vector3()},cen:{value:new THREE.Vector2()},inv:{value:new THREE.Matrix4()},lc:{value:new THREE.Vector2()}};
+ const l=new THREE.Mesh(new THREE.ShapeGeometry(aro(.95),24),new THREE.ShaderMaterial({transparent:true,uniforms:u,vertexShader:'varying vec3 w;varying vec2 p;void main(){p=position.xy;vec4 q=modelMatrix*vec4(position,1.);w=q.xyz;gl_Position=projectionMatrix*viewMatrix*q;}',
+ fragmentShader:`varying vec3 w;varying vec2 p;uniform sampler2D A,B;uniform float mz;uniform vec3 cam;uniform vec2 cen;uniform mat4 inv;
+ void main(){vec3 o=(inv*vec4(cam,1.)).xyz,q=(inv*vec4(w,1.)).xyz,d=q-o;float k=(${ZS.toFixed(3)}-o.z)/d.z;vec2 h=(o+d*k).xy;h=cen+(h-cen)/1.12;vec2 u=h/vec2(${sw.toFixed(4)},${shh.toFixed(4)})+.5;
+ vec2 e=abs(h)-vec2(${(sw/2).toFixed(4)},${(shh/2).toFixed(4)});bool dentro=max(e.x,e.y)<0.;float r=length(p/vec2(.99,.86));float br=smoothstep(.06,.0,abs(p.x+p.y*.55+.62))*.16+smoothstep(.02,.0,abs(p.x+p.y*.55+.47))*.12;
+ if(dentro){vec3 c=mix(texture2D(A,u).rgb,texture2D(B,u).rgb,mz);c*=1.-.10*smoothstep(.8,1.05,r);gl_FragColor=vec4(c+br*.5,1.);}else gl_FragColor=vec4(1.,1.,1.,.16+br);}`}));
+ at(l,s*LX,0,0);l.renderOrder=2;gaf.add(l);lentes.push({l,u,s});
+ const pv=new THREE.Group();at(pv,s*(LX+1.13),.34,0);pv.add(at(box(.16,.26,3.1,rojo,.07),0,0,-1.5));pv.add(at(box(.17,.27,.05,mat('#ffd9b8',.3),.02),0,0,-.35));pat.push({pv,s});gaf.add(pv)}
+const pu=sh(new THREE.Mesh(new THREE.TorusGeometry(.2,.085,16,30,Math.PI),rojo));pu.scale.set(1,.8,1.2);at(pu,0,.12,.0);gaf.add(pu);S.add(gaf);
+const pto=(u,v)=>[(u/390-.5)*sw,CY+(.5-v/844)*shh];
+const p1=pto(97,363),p2=pto(97,350),p3=pto(234,185),OJ=CY+1.25;
+// claves: t, valores
+const pista=(K,t)=>{let i=0;while(i<K.length-2&&t>K[i+1][0])i++;const a=K[i],b=K[i+1],k=ss(a[0],b[0],t);return a.slice(1).map((v,j)=>v+(b[j+1]-v)*k)};
+const G0=[p1[0]+LX+1.15,p1[1]+.4,1.5,-.2];
+const KG=[[0,...G0],[.75,p1[0]+LX,p1[1],.75,0],[2.15,p1[0]+LX+.04,p1[1]-.02,.75,0],[2.95,p2[0]+LX,p2[1],.75,0],[4.4,p2[0]+LX+.04,p2[1]+.02,.75,0],[5.2,p3[0]-LX,p3[1],.75,0],[6.75,p3[0]-LX-.04,p3[1],.75,0],[7.45,0,OJ+.9,2.5,0],[8.1,0,OJ,.52,0],[11.1,0,OJ,.52,0],[11.98,...G0]];
+// cámara: x,y objetivo, distancia, azimut, elevación
+const KC=[[0,p1[0]+.12,p1[1]+.12,8.2,5,2],[.8,p1[0],p1[1],7.6,0,0],[2.15,p1[0],p1[1],7.2,-2,0],[2.95,p2[0]+.0,p2[1],7.6,3,0],[4.4,p2[0],p2[1],7.2,1,0],[5.2,p3[0],p3[1],7.6,-3,0],[6.75,p3[0],p3[1],7.2,-1,0],[7.9,0,CY-.5,25.5,-17,5],[9.6,0,CY-.5,24.6,16,5],[11.1,0,CY-.5,24.6,-6,4],[11.98,p1[0]+.12,p1[1]+.12,8.2,5,2]];
+const cm=new THREE.PerspectiveCamera(35,W/H,.1,200),v=new THREE.Vector3(),o2=new THREE.Vector3();
+const out=document.createElement('canvas');out.width=W;out.height=H;const x=out.getContext('2d');
+const vis=(t,a,b)=>Math.min(ss(a,a+.22,t),1-ss(b-.2,b,t));
+const titulo=(ls,y,s,k,c='#fff',dy=30)=>{if(k<=0)return;x.save();x.globalAlpha=k;x.font=`800 ${s}px Outfit`;x.letterSpacing=(-s*.035)+'px';x.textAlign='center';x.fillStyle=c;ls.forEach((l,i)=>x.fillText(l,W/2,y+i*s*.98+(1-k)*dy));x.restore()};
+const pas=(l,y,s,bg,c,k)=>{if(k<=0)return;x.save();x.globalAlpha=k;x.font=`800 ${s}px Outfit`;x.letterSpacing=(-s*.02)+'px';x.textAlign='center';const w=x.measureText(l).width+s*1.1;x.translate(W/2,y);x.scale(.85+.15*k,.85+.15*k);x.fillStyle=bg;x.beginPath();x.roundRect(-w/2,-s*.92,w,s*1.84,s*.5);x.fill();x.fillStyle=c;x.fillText(l,0,s*.35);x.restore()};
+const usa=(a,b,m)=>{U.A.value=T[a][0];U.Ab.value=T[a][1];U.B.value=T[b][0];U.Bb.value=T[b][1];U.mz.value=m};
+window.frame=t=>{
+ if(PORTADA)t=9.0;
+ if(t<4)usa('inicio','pacientes',ss(2.42,2.66,t));else if(t<6.8)usa('pacientes','monturas',ss(4.66,4.9,t));else usa('monturas','inicio',ss(6.88,7.1,t));
+ U.foco.value=PORTADA?0:t<8.05?0:t<10?ss(8.05,8.45,t):1-ss(11.05,11.5,t);
+ let [gx,gy,gz,gr]=pista(KG,t);const f=Math.sin(t*2.6)*.012;gaf.position.set(gx,gy+(t<7?f:0),gz);gaf.rotation.set(0,0,gr);
+ const ab=PORTADA?1:ss(7.3,7.95,t)*(1-ss(11.05,11.5,t));for(const q of pat){q.pv.rotation.y=-q.s*(1-ab)*Math.PI*.5}
+ // el teléfono asiente cuando se pone los lentes
+ const n=t-8.1;cuerpo.rotation.x=n>0&&t<11?Math.sin(n*7)*Math.exp(-n*2.4)*.13:0;let sal=0;if(n>0&&n<.5)sal=Math.sin(n/.5*Math.PI)*.35;cuerpo.position.y=CY+sal;
+ let [cx,cy,d,az,el]=PORTADA?[0,CY+1.25,22,-13,3]:pista(KC,t);az*=Math.PI/180;el*=Math.PI/180;cm.position.set(cx+Math.sin(az)*Math.cos(el)*d,cy+Math.sin(el)*d,Math.cos(az)*Math.cos(el)*d);cm.lookAt(cx,cy,0);cm.updateMatrixWorld();
+ if(t>8.1&&t<11.05||PORTADA){gaf.position.y+=sal;const r=cuerpo.rotation.x,yy=OJ-CY;gaf.position.y+=(Math.cos(r)-1)*yy;gaf.position.z+=Math.sin(r)*yy;gaf.rotation.x=r}else gaf.rotation.x=0;
+ S.updateMatrixWorld();const inv=cuerpo.matrixWorld.clone().invert();
+ for(const q of lentes){q.u.cam.value.copy(cm.position);q.u.inv.value.copy(inv);q.l.getWorldPosition(v);v.applyMatrix4(inv);o2.copy(cm.position).applyMatrix4(inv);const k=(ZS-o2.z)/(v.z-o2.z);q.u.cen.value.set(o2.x+(v.x-o2.x)*k,o2.y+(v.y-o2.y)*k)}
+ R.render(S,cm);x.globalAlpha=1;x.drawImage(R.domElement,0,0);
+ if(PORTADA){titulo(['¿Tu óptica','ve borroso?'],385,142,1);return out}
+ const P=(l,a,b)=>pas(l,345,84,OSC,'#fff',a<0?1-ss(b-.2,b,t):vis(t,a,b));
+ P('¿Cuánto te deben?',-1,2.35);P('¿Quién te debe?',2.6,4.6);pas('¿Cuántas monturas hay?',345,76,OSC,'#fff',vis(t,4.85,6.9));
+ pas('Pantalla real · datos de ejemplo',1560,34,'#fff',OSC,Math.min(1,1-ss(6.7,6.9,t)));
+ titulo(['En 2027,','tu óptica ve claro.'],245,112,vis(t,8.15,11.25));
+ pas('Sistema para ópticas · itconectados.com',1545,44,OSC,'#fff',vis(t,8.7,11.2));
+ const w=ss(11.6,11.98,t);if(w>0){pas('¿Cuánto te deben?',345,84,OSC,'#fff',w);pas('Pantalla real · datos de ejemplo',1560,34,'#fff',OSC,w)}
+ return out};
+})();
+</script>

@@ -32,11 +32,14 @@ Pedido de Jose (27-dic-2026): *"todo es lo mismo, son cuadernos, solamente cambi
 - Probar cuadros: `NODE_PATH=$(npm root -g) node estudio/lib/film.js <pieza>/index.html x --stills 0,2,5 --out /tmp/st` (la ruta de la pieza es relativa a `estudio/`; carruseles con `--w 1080 --h 1350`).
 - Video final: `python3 estudio/<pieza>/audio.py /tmp/a.wav` y luego `... film.js <pieza>/index.html /tmp/reel.mp4 --audio /tmp/a.wav --jobs 4` (unos 2 minutos).
 - Capturas nítidas: `estudio/capturas/` tiene los guiones que recorren Pedidos ITC corriendo local (Postgres local, `prisma db push`, `db:seed`, `next dev -p 3111`).
+- Capturas de Óptica 2.0: `estudio/capturas/optica.js` (la app corre local; los pasos están en la primera línea del archivo).
 - **Copiar una pieza y cambiarle el texto está prohibido**: se reutilizan las herramientas, no el diseño.
 
 ### Banco de ideas (tachar al usar, agregar las que salgan de la revisión semanal)
 - Juego: "Pausa cuando el inventario cuadre" (números girando sobre un estante 3D).
-- Maqueta 3D de óptica: unos lentes gigantes que al girar enfocan la pantalla de Óptica 2.0.
+- ~~Maqueta 3D de óptica: unos lentes gigantes que al girar enfocan la pantalla de Óptica 2.0.~~ Usada: `estudio/2027-01-02-lentes-optica` (el cristal enfoca de verdad lo que hay detrás; sirve como lupa para otras escenas).
+- ~~Calendario 2027 con feriados y fechas de venta.~~ Usada: `estudio/2027-01-01-calendario`. Cerca de cada fecha se puede hacer una pieza propia (Carnaval 8-9 feb, Enamorados 14 feb).
+- Dato del 30-dic: la maqueta 3D del 28 fue la pieza de más alcance (247, 2 compartidos) y el duelo del 29 llevaba 45 el primer día. Lo 3D y lo atado a una fecha rinden más.
 - ~~Año nuevo (31-dic): un 2027 armado con objetos de 27 negocios distintos.~~ Usada: `estudio/2026-12-31-2027-negocios`. Sus 27 objetos (`objetos.js`) sirven como piezas sueltas para otras escenas.
 - Producto en primer plano: uñas (fotos de Glam Nails) y la agenda que se llena al ritmo de la música.
 - Proyecto real: Tío Jaime, el mismo mueble cambiando de color en la tienda online.

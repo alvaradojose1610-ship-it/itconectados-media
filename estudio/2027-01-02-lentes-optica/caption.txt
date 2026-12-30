@@ -1,0 +1,7 @@
+Sistema para ópticas en Venezuela: ponle lentes a tus cuentas.
+
+¿Cuánto te deben? ¿Quién te debe? ¿Cuántas monturas hay? Son tres preguntas de todos los días y casi siempre la respuesta es "déjame revisar". Aquí las tres se responden desde el teléfono: el saldo por cobrar, la ficha de cada paciente con lo que debe y el inventario de monturas.
+
+Es nuestra plataforma para ópticas, hecha en Venezuela. (Pantallas reales con datos de ejemplo.)
+
+¿Cuál de las tres te cuesta más responder hoy?
