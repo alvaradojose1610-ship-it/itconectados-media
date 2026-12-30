@@ -1,0 +1,36 @@
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:Archivo;src:url(../fuentes/Archivo.ttf);font-weight:100 900;font-stretch:62% 125%}
+body{margin:0;width:1080px;height:1920px;overflow:hidden;position:relative;color:#10281c}canvas{position:absolute;inset:0}
+#h{position:absolute;left:70px;right:70px;top:258px;font:900 112px/.96 Archivo;font-stretch:88%;letter-spacing:-.025em}
+#h span{color:#ea3b2e}
+#s{position:absolute;left:50%;transform:translateX(-50%) rotate(-2deg);bottom:300px;font:900 92px Archivo;font-stretch:90%;background:#10281c;color:#fff;padding:22px 52px 26px;border-radius:70px;white-space:nowrap}</style>
+<div id="h">¿Sales tú o sale <span>tu competencia?</span></div><div id="s">HOY 7 PM</div>
+<script type="importmap">{"imports":{"three":"../lib/three.module.js"}}</script><script type="module">
+import {THREE,escena,box,cyl,ball,mat,at,group,sh,toldo,planta} from '../lib/maqueta.js';
+const W=1080,H=1920;window.DUR=1;
+const {R,S,sun}=escena({W,H,fondo:'#a9e5bd',sombra:40});S.environmentIntensity=.6;
+const cam=new THREE.PerspectiveCamera(30,W/H,.1,300);
+const blanco=mat('#ffffff',.9),az=mat('#2458ff',.4);
+const tira=(x1,z1,x2,z2,w,y,m)=>{const l=Math.hypot(x2-x1,z2-z1);const b=new THREE.Mesh(new THREE.BoxGeometry(l+w*.55,.06,w),m);b.position.set((x1+x2)/2,y,(z1+z2)/2);b.rotation.y=-Math.atan2(z2-z1,x2-x1);b.receiveShadow=true;S.add(b)};
+const qtex=()=>{const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,256,256);x.fillStyle='#ea3b2e';x.font='900 200px Archivo';x.textAlign='center';x.textBaseline='middle';x.fillText('?',128,140);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return t};
+const pin=(c='#ea3b2e',q=false)=>{const g=new THREE.Group(),m=mat(c,.35);const cabeza=ball(1.1,m);cabeza.position.y=3;const cono=cyl(1.02,.04,2.2,m);cono.position.y=1.55;g.add(cabeza,cono);
+ if(q){const d=new THREE.Mesh(new THREE.CircleGeometry(.62,48),new THREE.MeshBasicMaterial({map:qtex(),toneMapped:false}));d.position.set(0,3.85,.86);d.rotation.x=-.8;g.add(d)}else{const o=ball(.48,mat('#fff',.4));o.position.set(0,3.25,.85);g.add(o)}return g};
+const casa=(w,h,d,c)=>{const g=group(at(box(w,h,d,mat(c,.7),.1),0,h/2,0),at(box(w+.18,.2,d+.18,mat('#fff',.8),.06),0,h+.05,0));const v=mat('#24405a',.25);for(let i=0;i<Math.floor(h/1.1);i++)for(let j=0;j<2;j++){g.add(at(box(w*.26,.5,.06,v,.02),(j-.5)*w*.46,.75+i*1.1,d/2+.01))}return g};
+const arbol=(s=1)=>{const g=group(at(cyl(.1,.13,.7,mat('#9a6a3f')),0,.35,0),at(ball(.62,mat('#2fa35f',.8)),0,1.1,0),at(ball(.42,mat('#41bb73',.8)),.2,1.6,.1));g.scale.setScalar(s);return g};
+const tienda=(c,a)=>{const g=new THREE.Group();g.add(at(box(5.2,3.4,3.6,mat(c,.75),.12),0,1.7,0),at(box(5.4,.25,3.8,mat('#fff',.8),.08),0,3.45,0));g.add(at(box(2.7,1.7,.1,mat('#24405a',.2),.05),-.9,1.35,1.8),at(box(1.05,2.1,.1,mat('#10281c',.4),.05),1.55,1.05,1.8));const t=toldo(4.9,8,a,'#ffffff');t.scale.set(1,1,.75);t.rotation.x=.4;g.add(at(t,0,2.75,1.75));return g};
+const put=(o,x,z,s=1,ry=0)=>{o.scale.multiplyScalar(s);o.rotation.y+=ry;at(o,x,0,z);S.add(o);return o};
+window.ready=(async()=>{await document.fonts.load('900 60px Archivo');
+ // calles
+ tira(-30,2,30,2,2.2,.03,blanco);tira(0,-30,0,30,2.2,.03,blanco);tira(-30,-9,30,-9,2.2,.03,blanco);
+ tira(-12,2.25,0,2.25,.55,.1,az);tira(.25,2,.25,-9,.55,.1,az);
+ // tiendas de la competencia con pin gris
+ [[-7,-5.5,'#ffd166','#2458ff',.35],[7,-5.5,'#c9a5ff','#10281c',-.35],[-7.3,9.5,'#6aa9ff','#ffd166',.2],[7.3,9.5,'#ff9ecb','#2458ff',-.2]].forEach(([x,z,c,a,r])=>{put(tienda(c,a),x,z,.8,r);put(pin('#8f9aa3'),x+(x<0?2.2:-2.2),z+(z<0?3.2:-2.6),.9)});
+ // casas y árboles de relleno
+ let q=7;const rnd=()=>(q=(q*16807)%2147483647)/2147483647;const pal=['#ff7a59','#ffd166','#6aa9ff','#c9a5ff','#ffffff','#ff9ecb'];
+ for(let i=0;i<0;i++){const x=0,z=0;put(casa(1.8,2+rnd()*3,1.8,pal[Math.floor(rnd()*6)]),x,z,1,-.3)}
+ [[-3,5],[3.2,5.5],[-12,-1],[12,0],[-3,-6],[3,-6.5],[-13,10],[13,11],[-2.6,11],[2.8,12]].forEach(([x,z])=>put(arbol(1+rnd()*.3),x,z));
+ // el pin gigante con la pregunta, en la esquina
+ put(pin('#ea3b2e',true),0,3.4,3.35);
+ put(planta(1.2),-2.2,4.6,1);
+})();
+window.frame=t=>{cam.position.set(0,30,30);cam.lookAt(0,5.5,-1.5);cam.updateProjectionMatrix();sun.position.set(-8,22,16);sun.target.position.set(0,0,0);sun.target.updateMatrixWorld();R.render(S,cam);document.body.prepend(R.domElement)};
+</script>
