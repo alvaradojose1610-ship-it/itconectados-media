@@ -1,0 +1,25 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:B;src:url(/w/fu/Bricolage.ttf);font-weight:200 800}body{margin:0}canvas{display:block}</style><canvas id=c width=1080 height=1920></canvas><script>
+const x=c.getContext('2d');const BG='#ff6a45',INK='#1d1512',CR='#fff4e6',YE='#ffd23f';
+const cl=(v)=>Math.min(1,Math.max(0,v)),ss=(a,b,t)=>{t=cl((t-a)/(b-a));return t*t*(3-2*t)},pop=(a,t)=>{t=cl((t-a)/.35);return 1+2.2*(t-1)**3+1.2*(t-1)**2};
+const key=(ks,t)=>{let i=0;while(i<ks.length-1&&t>=ks[i+1][0])i++;if(i==ks.length-1)return ks[i][1];return ks[i][1]+(ks[i+1][1]-ks[i][1])*ss(ks[i][0],ks[i+1][0],t)};
+let P,cache={};
+const img=async(s,n)=>{const k=s+'/'+String(n).padStart(5,'0');if(!cache[k]){const i=new Image;i.src=`/w/f/${k}.jpg`;await i.decode();const ks=Object.keys(cache);if(ks.length>12)delete cache[ks[0]];cache[k]=i}return cache[k]};
+window.ready=(async()=>{P=await(await fetch('/w/plan.json')).json();window.DUR=P.dur;await document.fonts.load('800 90px B');await document.fonts.load('600 40px B')})();
+const F=(p,w=800)=>x.font=`${w} ${p}px B`;
+function rr(a,b,w,h,r){x.beginPath();x.roundRect(a,b,w,h,r)}
+function phone(im,cx,cy,w,rot,taps,t){const h=w*2,s=w/390;x.save();x.translate(cx,cy);x.rotate(rot);x.translate(-w/2,-h/2);x.shadowColor='#5a1a0866';x.shadowBlur=70;x.shadowOffsetY=36;x.fillStyle='#16110f';rr(-w*.032,-w*.032,w*1.064,h+w*.064,w*.135);x.fill();x.shadowColor='#0000';x.save();rr(0,0,w,h,w*.105);x.clip();x.drawImage(im,0,0,w,h);
+ for(const[T,a,b]of taps||[]){const u=t-T;if(u>-.35&&u<.5){const k=u<0?1-ss(-.35,0,u)*.3:.7+u*1.2;x.globalAlpha=u<0?ss(-.35,-.1,u)*.75:.75*(1-u/.5);x.fillStyle=YE;x.strokeStyle=INK;x.lineWidth=3*s;x.beginPath();x.arc(a*s,b*s,26*s*k,0,7);x.fill();x.stroke();x.globalAlpha=1}}
+ x.restore();x.restore()}
+function cap(t,y,dark){const g=P.caps.find(g=>t>=g.a&&t<g.b);if(!g)return;const k=pop(g.a,t);x.save();x.translate(540,y);x.scale(.86+.14*k,.86+.14*k);x.textAlign='center';x.textBaseline='middle';F(g.l.length>1?74:82);const L=g.l;L.forEach((l,i)=>{const yy=(i-(L.length-1)/2)*88;if(dark){x.lineWidth=20;x.lineJoin='round';x.strokeStyle=INK;x.strokeText(l,0,yy)}x.fillStyle=dark?'#fff':INK;x.fillText(l,0,yy)});x.restore()}
+function nota(s,y,dark){F(28,600);x.textAlign='center';x.textBaseline='middle';const w=x.measureText(s).width+40;x.fillStyle=dark?'#0008':'#ffffff55';rr(540-w/2,y-24,w,48,24);x.fill();x.fillStyle=dark?'#fff':INK;x.fillText(s,540,y)}
+function fondo(t){x.fillStyle=BG;x.fillRect(0,0,1080,1920);x.save();x.strokeStyle='#ff8060';x.lineWidth=46;const d=Math.sin(t*.5)*20;for(const s of[-1,1]){rr(540+s*330-290,900+d,580,520,230);x.stroke()}x.beginPath();x.moveTo(500,1090+d);x.quadraticCurveTo(540,1050+d,580,1090+d);x.stroke();x.restore()}
+window.frame=async t=>{const S=P.seg;let s=S[0];for(const q of S)if(t>=q.a)s=q;const u=t-s.a,n=(s,k)=>Math.min(s.n-1,Math.round((s.f0||0)*30+u*30*(s.v||1)));
+ x.setTransform(1,0,0,1,0,0);
+ if(s.k=='hook'){const im=await img('hook',n(s));const z=1.02+.05*u/4;x.save();x.translate(540,900);x.scale(z,z);x.drawImage(im,-540,-900,1080,1920);x.restore();const f=.6-(u%.6);if(u>.3&&u%.6<.07){x.fillStyle='#ffffff30';x.fillRect(0,0,1080,1920)}cap(t,285,1);nota('Persona 3D de demostración',1600,1)}
+ else{fondo(t);
+  if(s.k=='fin'){const im=await img('prob',s.im);const e=pop(s.a,t);phone(im,540,1240+(1-e)*600,560,-.06+.02*Math.sin(t),0,0);x.textAlign='center';x.textBaseline='middle';x.fillStyle=INK;F(118);x.save();x.translate(540,330);x.scale(e,e);x.fillText('Vitrina virtual',0,-10);F(54,600);x.fillText(t<s.a+1.95?'con probador en vivo':'¿La quieres para tu óptica?',0,92);x.restore();
+   const e2=pop(s.a+1.3,t);if(t>s.a+1.3){x.save();x.translate(540,1500);x.scale(e2,e2);x.fillStyle=INK;rr(-370,-72,740,144,72);x.fill();x.fillStyle=YE;F(66);x.fillText('itconectados.com',0,4);x.restore()}}
+  else{const im=await img(s.k,n(s));const w=key(s.w,u),cy=key(s.y,u),cx=key(s.x||[[0,540]],u);const inn=s.k=='cat'?(1-pop(s.a,t))*900:0;phone(im,cx,cy+inn,w,key(s.r||[[0,0]],u),s.taps,(s.f0||0)+u*(s.v||1));
+   cap(t,295,0);if(s.k=='prob'&&u>2.2)nota('Persona 3D de demostración',500,1)}}
+ return c}
+</script>
