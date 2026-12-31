@@ -88,6 +88,7 @@
 | 28-dic | Línea nueva: teaser "HOY 7 PM" del reel Maqueta 3D "Este local mide 15 cm" (fondo amarillo; la maqueta de la hamburguesería vista desde la cocina, con la moto y la pantalla del chat de Pedidos ITC, Datos de ejemplo; texto "¿Cuánto crees que mide este local?") | historias/2026-12-28.jpg | 18072418685716575 |
 | 29-dic | Línea nueva: teaser "HOY 7 PM" del reel Duelo "Vender esta blusa: ¿chat o link?" (fondo lila con acentos rojos; el teléfono con el chat de la clienta en primer plano, foto de la blusa y burbuja roja "14"; texto "Una blusa. 14 mensajes." y "¿Y con link? HOY 7 PM", sin mostrar el lado del link) | historias/2026-12-29.jpg | 18036774302684271 |
 | 30-dic | Línea nueva: teaser "HOY 7 PM" del carrusel Guía "Búscate en Google Maps" (fondo verde menta; pin rojo gigante en 3D con "?" en el cruce de calles, rodeado de pines grises de la competencia; texto "¿Sales tú o sale tu competencia?" y "HOY 7 PM", sin mostrar los pasos) | historias/2026-12-30.jpg | 18139739419669203 |
+| 31-dic | Línea nueva: teaser "HOY 7 PM" del reel Juego en 3D "27 negocios: busca el tuyo" (fondo azul eléctrico; primer plano del "0" de la maqueta con el teléfono de Pedidos ITC, Datos de ejemplo, rodeado de farmacia, heladería, gimnasio, panadería, cafetería, balón, mueble y moto, sin mostrar el 2027 completo; texto "27 negocios. ¿Está el tuyo?" y "HOY 7 PM") | historias/2026-12-31.jpg | (pendiente) |
 
 ## Programado
 | Fecha | Tipo | Tema / pieza | Archivo(s) | CTA |
