@@ -39,6 +39,7 @@
 | 29-dic | Reel | Cada post, un mundo distinto: duelo "Vender esta blusa: ¿chat o link?" (ropa, Pedidos ITC) | estudio/2026-12-29-duelo-blusa/ | (pregunta: ¿cuál es la pregunta que más te repiten en el día?) | https://www.instagram.com/reel/DhjNiCJKScP/ |
 | 30-dic | Carrusel (8) | Cada post, un mundo distinto: guía "Búscate en Google Maps" (6 pasos para aparecer gratis) | estudio/2026-12-30-google-maps/ | (pregunta: ¿en cuál paso te quedaste trancado?) | https://www.instagram.com/p/DhlyXBkCP5P/ |
 | 31-dic | Reel (14 s) | Cada post, un mundo distinto: juego 3D "27 negocios: busca el tuyo" (Feliz 2027, Pedidos ITC) | estudio/2026-12-31-2027-negocios/ | (pregunta: ¿qué número es el tuyo? Y si no está, ¿cuál nos faltó?) | https://www.instagram.com/reel/DhoXDZAMocW/ |
+| 01-ene | Carrusel (10) | Cada post, un mundo distinto: guía "Las fechas de 2027 para tu negocio" (calendario 3D, 14 feriados nacionales y 5 fechas de venta, Pedidos ITC) | estudio/2027-01-01-calendario/ | (pregunta: ¿cuál de estas fechas mueve más tu negocio?) | https://www.instagram.com/p/Dhq7_cljE2C/ |
 
 ### Línea "Cada post, un mundo distinto" (manda desde el 28-dic; ver README)
 | Fecha | Hora | Formato · color | Pieza | Archivo(s) | Estado |
@@ -47,7 +48,7 @@
 | Mar 29-dic | 19:00 | Duelo · rojo y lila | Reel "Vender esta blusa: ¿chat o link?" (ropa, Pedidos ITC) | estudio/2026-12-29-duelo-blusa/ | PUBLICADO 29-dic 19:02 (media id 18139971187665287, https://www.instagram.com/reel/DhjNiCJKScP/). |
 | Mié 30-dic | 19:00 | Guía para guardar · verde | Carrusel (8) "Búscate en Google Maps" | estudio/2026-12-30-google-maps/ | PUBLICADO 30-dic 19:02 (media id 18392808205233074, https://www.instagram.com/p/DhlyXBkCP5P/). |
 | Jue 31-dic | 19:00 | Juego en 3D · azul eléctrico | Reel (14 s) "27 negocios: busca el tuyo", un 2027 armado con 27 rubros numerados (varios rubros, Pedidos ITC) | estudio/2026-12-31-2027-negocios/ | PUBLICADO 31-dic 19:02 (media id 18098618570205015, https://www.instagram.com/reel/DhoXDZAMocW/). |
-| Vie 1-ene | 19:00 | Guía para guardar · rosado | Carrusel (10) "Las fechas de 2027 para tu negocio": calendario 3D mes a mes, 14 feriados nacionales y 5 fechas de venta (Pedidos ITC, tienda de ropa) | estudio/2027-01-01-calendario/ | Programado |
+| Vie 1-ene | 19:00 | Guía para guardar · rosado | Carrusel (10) "Las fechas de 2027 para tu negocio": calendario 3D mes a mes, 14 feriados nacionales y 5 fechas de venta (Pedidos ITC, tienda de ropa) | estudio/2027-01-01-calendario/ | PUBLICADO 1-ene 19:02 (media id 18137566249699443, https://www.instagram.com/p/Dhq7_cljE2C/). |
 | Sáb 2-ene | 19:00 | Producto en primer plano · verde azulado | Reel (12 s) "¿Tu óptica ve borroso?": lentes gigantes que enfocan las pantallas de Óptica 2.0 | estudio/2027-01-02-lentes-optica/ | Programado |
 | Dom 3-ene | 19:00 | Juego en 3D · crema con 12 colores | Reel (13 s) "Pausa: te sale tu color": abanico de uñas gigantes que gira, cae en el rojo y la clienta aparta su cita (salón de uñas, Pedidos ITC) | estudio/2027-01-03-unas-tu-color/ | Programado |
 | Lun 4-ene | 19:00 | Maqueta 3D con personajes · morado | Reel (14 s) "Cobrar la mensualidad": tiro libre contra la barrera de las excusas, gol del sistema y recibo (academia deportiva) | estudio/2027-01-04-tiro-libre-academia/ | Programado |
