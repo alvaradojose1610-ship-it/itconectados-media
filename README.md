@@ -34,6 +34,8 @@ Pedido de Jose (27-dic-2026): *"todo es lo mismo, son cuadernos, solamente cambi
 - Capturas nítidas: `estudio/capturas/` tiene los guiones que recorren Pedidos ITC corriendo local (Postgres local, `prisma db push`, `db:seed`, `next dev -p 3111`).
 - Capturas de Óptica 2.0: `estudio/capturas/optica.js` (la app corre local; los pasos están en la primera línea del archivo).
 - **Copiar una pieza y cambiarle el texto está prohibido**: se reutilizan las herramientas, no el diseño.
+- Portada: en la cuadrícula se ve solo de y=240 a y=1680. Deja el título por debajo de y≈300.
+- Letras nuevas (licencia abierta OFL): `fuentes/abril-fatface…` y `fuentes/anton…`.
 
 ### Banco de ideas (tachar al usar, agregar las que salgan de la revisión semanal)
 - Juego: "Pausa cuando el inventario cuadre" (números girando sobre un estante 3D).
@@ -41,9 +43,11 @@ Pedido de Jose (27-dic-2026): *"todo es lo mismo, son cuadernos, solamente cambi
 - ~~Calendario 2027 con feriados y fechas de venta.~~ Usada: `estudio/2027-01-01-calendario`. Cerca de cada fecha se puede hacer una pieza propia (Carnaval 8-9 feb, Enamorados 14 feb).
 - Dato del 30-dic: la maqueta 3D del 28 fue la pieza de más alcance (247, 2 compartidos) y el duelo del 29 llevaba 45 el primer día. Lo 3D y lo atado a una fecha rinden más.
 - ~~Año nuevo (31-dic): un 2027 armado con objetos de 27 negocios distintos.~~ Usada: `estudio/2026-12-31-2027-negocios`. Sus 27 objetos (`objetos.js`) sirven como piezas sueltas para otras escenas.
-- Producto en primer plano: uñas (fotos de Glam Nails) y la agenda que se llena al ritmo de la música.
+- ~~Producto en primer plano: uñas (fotos de Glam Nails) y la agenda que se llena al ritmo de la música.~~ Rubro usado el 3-ene.
 - Proyecto real: Tío Jaime, el mismo mueble cambiando de color en la tienda online.
-- Duelo de cobranza: 9 mensajes incómodos vs. un recordatorio (academias).
+- ~~Duelo de cobranza: 9 mensajes incómodos vs. un recordatorio (academias).~~ Usada como tiro libre 3D: `estudio/2027-01-04-tiro-libre-academia` (los globos de chat con patas son personajes que pueden volver, en otra escena y otro color).
+- ~~Juego "pausa y te sale tu color" para salones de uñas.~~ Usada: `estudio/2027-01-03-unas-tu-color`.
+- Día de Reyes (6-ene): tres regalos gigantes para un negocio, en 3D.
 - Guía: "Qué pedir antes de pagar por una página web", como lista de chequeo de un taller mecánico.
 - Con voz: "Un día de Carlos, el de la hamburguesería", todo contado por notificaciones en la pantalla bloqueada.
 

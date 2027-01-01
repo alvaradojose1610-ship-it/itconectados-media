@@ -1,0 +1,42 @@
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:Abril;src:url(../fuentes/abril-fatface-latin-400-normal.woff2)}@font-face{font-family:Outfit;src:url(../fuentes/Outfit.woff2);font-weight:100 900}body{margin:0;font-family:Abril}</style>á<b style="font-family:Outfit;font-weight:700">á</b>
+<script type="importmap">{"imports":{"three":"../lib/three.module.js"}}</script>
+<script type="module">
+// Juego: un abanico de muestras de uñas gira detrás del teléfono; al pausar, arriba queda "tu color".
+import {THREE,escena,pantalla,telefono,at,group,ss,pop,clamp,loadImg} from '../lib/maqueta.js';
+window.DUR=13;const W=1080,H=1920,TIN='#3a1420';
+const COL=[['Amarillo araguaney','#f7b500'],['Verde Ávila','#1d8a4b'],['Fucsia trinitaria','#e3168c'],['Turquesa Los Roques','#12c4c9'],['Marrón guayoyo','#6b3a20'],['Naranja crepúsculo','#ff7a1f'],['Azul Morrocoy','#1f62ea'],['Rosado guayaba','#ff7f97'],['Negro azabache','#1a1520'],['Rojo joropo','#d60f2c'],['Morado nazareno','#6c34c7'],['Blanco queso de mano','#fff8ea']];
+const N=COL.length,INI=1; // 32 pasos después de INI cae en el rojo de la foto
+const paso=t=>t<3.4?8*t:27.2+4.8*(1-Math.pow(1-clamp((t-3.4)/1.6),8/3));
+function una(c){const g=new THREE.BufferGeometry(),U=24,V=48,p=[],ix=[];const L=3.5;
+ for(let j=0;j<=V;j++){const v=j/V;const b=Math.sqrt(1-Math.pow(1-clamp(v/.16),2)),q=clamp((v-.5)/.5);const w=.84*b*Math.sqrt(Math.max(0,1-Math.pow(q,2.3)))*(1-.06*v);
+  for(let i=0;i<=U;i++){const u=i/U*2-1;p.push(w*u,v*L,.52*Math.sqrt(Math.max(0,1-u*u*.93))*w/.84+.22*Math.sin(v*Math.PI))}}
+ for(let j=0;j<V;j++)for(let i=0;i<U;i++){const a=j*(U+1)+i;ix.push(a,a+1,a+U+1,a+1,a+U+2,a+U+1)}
+ g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));g.setIndex(ix);g.computeVertexNormals();
+ const m=new THREE.Mesh(g,new THREE.MeshPhysicalMaterial({color:c,roughness:.22,clearcoat:1,clearcoatRoughness:.04,side:THREE.DoubleSide,envMapIntensity:1.5}));m.castShadow=true;return m}
+window.ready=(async()=>{await Promise.all([document.fonts.load('80px Abril','áñ'),document.fonts.load('700 60px Outfit','áñ')]);
+const I={};await Promise.all([0,1,2,3].map(async n=>I['n'+n]=await loadImg(`pantallas/n${n}.jpg`)));
+const {R,S,sun,piso}=escena({fondo:'#f4e6d0',sombra:30});piso.rotation.set(0,0,0);piso.position.z=-1.3;piso.material.opacity=.17;sun.position.set(-7,13,17);S.environmentIntensity=.8;
+const F=pantalla(I,[{t:-1,img:'n0',tap:[319,545],tt:6.15},{t:6.3,img:'n1',modo:'sube',tap:[251,270],tt:7.45},{t:7.55,img:'n2',modo:'funde',tap:[211,370],tt:8.6},{t:8.75,img:'n3',modo:'sube'}]);
+const tel=telefono({frente:F.tex,color:'#3a1420'});const T=group(tel);S.add(T);
+const flor=new THREE.Group();S.add(flor);const P=COL.map(([n,c],i)=>{const u=una(c),q=new THREE.Group(),h=new THREE.Group();h.add(u);q.add(h);q.rotation.z=i/N*Math.PI*2;flor.add(q);return{u,h,i}});
+const cm=new THREE.PerspectiveCamera(24,W/H,.1,200);
+const out=document.createElement('canvas');out.width=W;out.height=H;const x=out.getContext('2d');
+const tit=(t,a,b,ls,size=128,y=340)=>{const k=Math.min(ss(a,a+.35,t),1-ss(b-.22,b,t));if(k<=0)return;x.save();x.globalAlpha=k;x.translate(0,(1-k)*30);x.font=size+'px Abril';x.textAlign='center';x.fillStyle=TIN;x.letterSpacing='-1px';ls.forEach((l,i)=>x.fillText(l,W/2,y+i*size*1.0));x.restore()};
+const nota=(y,k,l)=>{x.save();x.globalAlpha=k;x.font='600 30px Outfit';x.textAlign='center';x.fillStyle=TIN;x.fillText(l,W/2,y);x.restore()};
+window.frame=t=>{
+ const fin=ss(10.35,11.2,t),z=ss(5.0,5.9,t)*(1-fin);           // z: el teléfono pasa al frente
+ const p=paso(t)+(t>10.3?12*ss(10.3,13,t)*1:0),i=Math.floor(p+1e-6),f=p-i,ang=(i+ss(.25,.95,f)+INI);
+ flor.rotation.z=-ang/N*Math.PI*2;const sel=((Math.round(ang)%N)+N)%N;
+ P.forEach(({u,h,i:k})=>{const d=Math.min((k-ang%N+2*N)%N,(ang%N-k+2*N)%N),e=Math.max(0,1-d)*(1-z);h.position.y=1.72+.42*e+z*.3;h.scale.setScalar((1+.17*e)*(1+.12*z));h.position.z=-.75+.55*e;u.rotation.x=.1-.05*e});
+ flor.position.set(0,-1.45*(1-z)-1.6*z,-.2);const br=1+.02*Math.sin(t*5);flor.scale.setScalar(br*(1+.08*z));
+ T.position.set(0,-1.45*(1-z)-1.6*z,.9);T.scale.setScalar(.66+.66*z);T.rotation.y=(1-z)*.16*Math.sin(t*2.2+.6)+z*.05*Math.sin(t*1.4);T.rotation.x=-.03;
+ cm.position.set(0,.2,47);cm.lookAt(0,0,0);F.draw(t);R.render(S,cm);x.drawImage(R.domElement,0,0);
+ if(t<5.35){const[n,c]=COL[sel];const k=1-ss(5.05,5.35,t);x.save();x.globalAlpha=k;x.font='700 62px Outfit';x.letterSpacing='-1px';const w=x.measureText(n).width+110,cl=sel==11;x.translate(W/2,572);const s=1+.1*(t>4.9?Math.sin(clamp((t-4.9)/.35)*Math.PI):0);x.scale(s,s);x.fillStyle=c;x.beginPath();x.roundRect(-w/2,-56,w,112,56);x.fill();x.fillStyle=(cl||sel==0)?TIN:'#fff';x.textAlign='center';x.fillText(n,0,21);x.restore()}
+ tit(t,-1,5.15,['Pausa: te sale','tu color']);
+ tit(t,5.35,10.35,['Tu clienta','aparta sola.']);
+ tit(t,10.7,14,['Tú solo pintas.'],140,400);
+ nota(1745,Math.min(ss(5.5,5.9,t),1-ss(10.1,10.35,t)),'Pantallas reales de Pedidos ITC · datos de ejemplo');
+ const k=ss(11,11.4,t);if(k>0){x.save();x.globalAlpha=k;x.fillStyle=TIN;x.beginPath();x.roundRect(W/2-250,470,500,88,44);x.fill();x.font='700 44px Outfit';x.fillStyle='#fff';x.textAlign='center';x.fillText('itconectados.com',W/2,529);x.restore()}
+ return out};
+})();
+</script>

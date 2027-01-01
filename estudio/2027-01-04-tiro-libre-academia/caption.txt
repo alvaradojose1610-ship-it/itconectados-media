@@ -1,0 +1,9 @@
+Sistema para academias deportivas en Venezuela: cobrar la mensualidad sin chocar con la barrera.
+
+Ya conoces a los tres defensas: "mañana te pago", "¿ya se venció?" y "el viernes sin falta".
+
+En el sistema ves quién debe, cuánto y desde cuándo, en dólares y en bolívares. Tocas Recordar y se abre WhatsApp para escribirle al representante. Él reporta su pago, tú lo apruebas y el recibo se genera solo.
+
+Sirve para fútbol, natación, baile, artes marciales o cualquier academia que cobre todos los meses. (Pantallas reales con datos de ejemplo.)
+
+¿Cuál es la excusa que más te meten a ti?
